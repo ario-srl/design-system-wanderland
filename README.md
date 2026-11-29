@@ -52,7 +52,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 
 - Effetto di lettura allo scroll: le parole passano da `read-off` a `read-on` (sezioni chiare) con una transizione colore di 200ms lineare.
 - La parola evidenziata fluttua con un gradiente tra `gold-glow`, `gold-light`, `gold-deep` e `sage` in un ciclo di 5.2s.
-- Le card a ventaglio si muovono con 420ms e curva `cubic-bezier(.2,.8,.2,1)`.
+- Le card a ventaglio si muovono con 420ms e curva `cubic-bezier(.2,.8,.2,1)`; con la stessa durata e la stessa curva si spostano i dati della fascia dei dati quando si attacca in alto (vedi BarraDati).
 - La galleria fotografica scorre in continuo, lineare, con un passaggio ogni 9s (vedi componente **Galleria**).
 - Transizioni di interfaccia, sempre con curva `ease`: colore dei link di navigazione 0.2s; sfondo (e colore) dei bottoni 0.2s; voci delle FAQ 0.3s per sfondo, bordo e ombra, 0.4s per lo spostamento.
 - Focus da tastiera sempre visibile: contorno 2px `sand` con distanza 4px sui link e sui bottoni del menu, 2px `gold` con distanza 2px sulle domande delle FAQ; sui bottoni il focus ha lo stesso aspetto dell'hover.
