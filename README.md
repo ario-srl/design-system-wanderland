@@ -19,6 +19,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - Il bottone principale è `button-bg` con testo `button-text`. Il bottone secondario "Indietro" vive solo su sezioni scure e usa `button-secondary-bg` e `button-secondary-border`. Tutti i bottoni hanno sempre `radius-pill`.
 - I campi del form sono un bordino `field-border` di 1px su `field-bg` trasparente (19%; il select 12%, `field-select-bg`), con `radius-field`. Radio e checkbox usano `field-check` (#D2C8BB), mai blu.
 - Oro (`gold`, `gold-glow`, `gold-light`, `gold-deep`) e salvia (`sage`) servono ad azioni, alla parola evidenziata e (solo `gold`) agli eyebrow, mai come sfondo di sezione.
+- La scala della difficoltà (`difficolta-1` … `difficolta-5`, dal verde all'arancio del logo) è solo grafica: colora le barre del livello nel catalogo, mai testo o sfondi di sezione. Il livello è sempre scritto accanto.
 - Unica eccezione alla palette: `whatsapp-green` (#25D366), solo come sfondo del pulsante WhatsApp fisso su mobile e tablet (componente WhatsAppFisso).
 - I colori del logo (`forest`, `ember`, `stone`) sono decorativi. `forest` si usa solo su sezioni chiare; `ember` e `stone` non vanno usati per testo piccolo.
 - Tre coppie sono sotto la soglia 4.5:1 e restano esatte: `slate-70` come testo corrente sulle sezioni chiare (3.7-4.1:1), `button-text` bianco su `button-bg` (2.3:1) e gli eyebrow `gold` sulle sezioni chiare (2.0-2.3:1). Se ti serve la leggibilità piena, usa `slate` (solido) per il corpo e `navy` sul bottone (7.0:1), e dichiaralo.
@@ -43,6 +44,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 ## Forme, spazio e ombre
 
 - I bottoni usano `radius-pill` (9999px, il massimo); i campi del form `radius-field` (4px).
+- Le card e le righe del catalogo e la foto di apertura del catalogo usano `radius-box` (25px).
 - Le card polaroid usano `radius-card` (14px) per la cornice e `radius-photo` (10px) per la foto, con `shadow-polaroid`; la card in primo piano usa `shadow-polaroid-active`.
 - Il box dei requisiti e la foto dell'offerta usano `radius-box` (25px); le slide della Galleria `radius-slide` (12px). Non uniformarli a `radius-card` o `radius-photo`.
 - Quando due card polaroid si sovrappongono, nessuna copre la caption dell'altra: in coppia sfalsata la prima (in alto a sinistra) sta sopra la seconda.
@@ -56,7 +58,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - Le card a ventaglio si muovono con 420ms e curva `cubic-bezier(.2,.8,.2,1)`; con la stessa durata e la stessa curva si spostano i dati della fascia dei dati quando si attacca in alto (vedi BarraDati).
 - La galleria fotografica scorre in continuo, lineare, con un passaggio ogni 9s (vedi componente **Galleria**).
 - Transizioni di interfaccia, sempre con curva `ease`: colore dei link di navigazione 0.2s; sfondo (e colore) dei bottoni 0.2s; voci delle FAQ 0.3s per sfondo, bordo e ombra, 0.4s per lo spostamento.
-- Focus da tastiera sempre visibile: contorno 2px `sand` con distanza 4px sui link e sui bottoni del menu, 2px `gold` con distanza 2px sulle domande delle FAQ; sui bottoni il focus ha lo stesso aspetto dell'hover.
+- Focus da tastiera sempre visibile: contorno 2px `sand` con distanza 4px sui link e sui bottoni del menu, 2px `gold` con distanza 2px sulle domande delle FAQ, 2px `navy` (`focus-light`) con distanza 2px su filtri e bottoni secondari delle sezioni chiare; sulle CTA il focus ha lo stesso aspetto dell'hover.
 - Rispetta sempre `prefers-reduced-motion`: niente animazioni, gradiente fermo, galleria ferma e scorrimento della pagina senza animazione.
 
 ## Logo e favicon
@@ -100,15 +102,17 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 
 ## Navigazione
 
-- **Intestazione (desktop):** logo a sinistra e link a destra, distanziati di 36px. Stile `nav-link`: DM Sans Medium 16px, colore `nav-link` (`sand-96`), che diventa `white` al passaggio del mouse; nessuna sottolineatura. Da 1024px in giù i link si nascondono e compare il bottone del menu.
+- **Intestazione (desktop):** logo a sinistra e link a destra, distanziati di 36px, in quest'ordine: Manifesto, Come viaggiamo, Esperienze (con il sottomenu delle tre linee, vedi MenuEsperienze), Chi siamo. Sulle pagine senza foto di apertura (per esempio il catalogo) l'intestazione è una fascia `navy`. Stile `nav-link`: DM Sans Medium 16px, colore `nav-link` (`sand-96`), che diventa `white` al passaggio del mouse; nessuna sottolineatura. Da 1024px in giù i link si nascondono e compare il bottone del menu.
 - **Menu mobile:** pannello a tutto schermo con sfondo `menu-bg` (`navy` al 98%) e logo in alto. Le voci usano lo stile `menu-link` (DM Sans Medium 26px, `nav-link`), allineate a sinistra, con 20px sopra e sotto e un separatore 1px `menu-divider` tra l'una e l'altra.
 - Il menu si chiude con il bottone di chiusura, con il tasto Esc o toccando una voce. Mentre è aperto la pagina sotto non scorre e il focus passa al bottone di chiusura.
 - Le icone del menu (apri e chiudi) sono tracciate in `sand`.
+- **Stato delle linee:** le chip «In arrivo» (Labs) e «Prossimamente» (Expeditions) della home si ripetono uguali nel sottomenu «Esperienze»; una linea senza chip ha la sua pagina di catalogo. Quando lo stato cambia, cambia in entrambi i posti.
+- **Percorso (breadcrumb):** nelle pagine di catalogo, sopra il titolo; vedi FiltriCatalogo.
 
 ## Componenti
 
-- **Button**: bottone principale e secondario del form multistep.
-- **FormField**: campo di testo, select ed etichette radio su sezione scura.
+- **Button**: bottone principale e secondario del form multistep, CTA di pagina (anche nelle card, con la variante di attesa «Avvisami») e bottone secondario chiaro.
+- **FormField**: campo di testo, select ed etichette radio su sezione scura; campo di testo su sezione chiara.
 - **PolaroidCard**: card polaroid con foto e caption "Wanderland **Linea**".
 - **GradientWord**: parola evidenziata in corsivo con gradiente nell'H1.
 - **Galleria**: carosello fotografico in prospettiva (coverflow) che scorre in continuo.
@@ -117,6 +121,9 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 - **WhatsAppFisso**: pulsante tondo verde di WhatsApp fisso in basso a destra, su mobile e tablet.
 - **BarraHero**: date e tappe in fondo alla foto di apertura delle pagine itinerario, sotto una linea di 1px; su mobile si dispongono in colonna, una sotto l'altra.
 - **BarraDati**: la fascia dei dati sotto la foto di apertura (Esperienza, Durata, Distanza, Prezzo). Scorrendo si attacca in alto e mostra la CTA «Richiedi informazioni» con l'icona WhatsApp, la stessa dell'apertura.
+- **CardCatalogo**: card di un itinerario nel catalogo di una linea e riga della vista «Partenze», con la scala della difficoltà e l'avviso «Avvisami» per i weekend esauriti.
+- **FiltriCatalogo**: apertura del catalogo (percorso, titolo, foto), filtri a pillola, conteggio e selettore «Itinerari» / «Partenze».
+- **MenuEsperienze**: voce «Esperienze» dell'intestazione con il sottomenu delle tre linee e le stesse chip di stato della home.
 
 ## Icone
 

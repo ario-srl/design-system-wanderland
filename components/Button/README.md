@@ -32,3 +32,21 @@ La CTA che apre una chat WhatsApp porta il glifo ufficiale di WhatsApp prima del
 - Padding verticale `space-16` (16px), così la CTA resta alta 50px; padding orizzontale come le altre CTA di pagina: `space-42` e larghezza minima 249px nell'apertura, `space-51` altrove.
 - L'icona è decorativa: il testo dell'etichetta basta a dire dove porta il link.
 - Il glifo non si ridisegna, non si ricolora in verde e non si usa fuori dalle CTA WhatsApp.
+
+### CTA di pagina nelle card
+
+Nelle card e nelle righe del catalogo (CardCatalogo) la CTA di pagina occupa tutta la sua colonna: stessa etichetta `button-cta`, stessa altezza (50px) e stessi colori, ma padding orizzontale 16px al posto di `space-51`, su una riga.
+
+- **Principale** «Scopri il weekend»: come la CTA principale.
+- **Di attesa** «Avvisami» (weekend esaurito, per ricevere la nuova data): sfondo `button-notify-bg` (`stone`), testo bianco (4.2:1); hover e focus `button-notify-hover-bg` (`navy`), transizione dello sfondo 0.2s `ease`. È anche il bottone che invia il modulo dell'avviso.
+- **Disabilitata** «Sold out»: dopo l'invio dell'avviso, come la CTA disabilitata.
+
+## Bottone secondario chiaro
+
+Il bottone secondario delle sezioni chiare (per esempio «Vedi 1 partenza», «Guarda il percorso» nelle card del catalogo). Non è una CTA: non è in maiuscolo e non ha fondo pieno.
+
+- Alto 50px, `radius-pill`, fondo `button-light-bg` (`white`), bordo 1px `list-divider`, testo `nav-link` (DM Sans Medium 16px) in `navy`.
+- Icona di linea a 22px a sinistra dell'etichetta, a 10px, nel colore del testo.
+- Hover: il bordo diventa `button-light-hover-border` (`navy`), transizione 0.2s `ease`.
+- Focus da tastiera: contorno `focus-light` (2px `navy` a 2px).
+- Il bottone tondo di chiusura (44 × 44px, `icona-chiudi` a 18px) usa gli stessi colori e stati.
