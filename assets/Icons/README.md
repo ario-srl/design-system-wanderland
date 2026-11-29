@@ -22,6 +22,17 @@ Icone di interfaccia:
 |---|---|
 | `icona-info.svg` | Informazioni (cerchio con «i»): bottone del componente InfoRequisito |
 | `icona-chiudi.svg` | Chiudi (croce): chiusura dei pannelli |
+| `icona-freccia-giu.svg` | Freccia in giù: apertura di un select o di un sottomenu (FiltriCatalogo, MenuEsperienze), mostrata a 14px |
+
+Icone dei dati del catalogo (componente **CardCatalogo**):
+
+| File | Voce |
+|---|---|
+| `icona-calendario.svg` | Prossima partenza (calendario); anche nel bottone «Vedi le partenze» |
+| `icona-distanza.svg` | Distanza (percorso tra due punti); anche nel bottone «Guarda il percorso» |
+| `icona-fuoristrada.svg` | Percentuale di fuoristrada (ruota vista di fronte) |
+| `icona-pernotto.svg` | Pernotto incluso (letto) |
+| `icona-pasti.svg` | Pasti inclusi (forchetta e coltello) |
 
 Icona di marca (eccezione alla regola delle icone di linea):
 
@@ -29,4 +40,4 @@ Icona di marca (eccezione alla regola delle icone di linea):
 |---|---|
 | `icona-whatsapp.svg` | Glifo ufficiale di WhatsApp, pieno (`fill="currentColor"`). Fonte: Meta, risorse del marchio WhatsApp (about.meta.com/brand/resources/whatsapp/whatsapp-brand), tracciato da Simple Icons 16.39.0. Solo nelle CTA WhatsApp (vedi Button) e nel pulsante WhatsApp fisso (vedi WhatsAppFisso) |
 
-Su WordPress il caricamento di SVG è disattivato finché non si installa un plugin che lo abilita. Fatto questo, i file vanno caricati e usati come elemento Icona di Elementor. Fino ad allora, sulle pagine le icone sono inserite in modo provvisorio come immagine in linea (`data:image/svg+xml`, codificata) nello pseudo-elemento `::before` della voce.
+Su WordPress gli SVG si caricano nella libreria media e si usano come elemento Icona di Elementor (`e-svg`). Le icone inserite in passato come immagine in linea (`data:image/svg+xml`) nello pseudo-elemento `::before` sono provvisorie e vanno migrate all'elemento Icona. Fa eccezione la freccia dei select, che è disegnata dal CSS del componente.
