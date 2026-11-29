@@ -8,3 +8,4 @@ Lista dei requisiti del veicolo nella sezione «Prima di partire» delle pagine 
 - **Nome:** stile `requisito`, cioè DM Sans Bold 700, 17px, interlinea 1.25, `navy`, maiuscole e minuscole normali (niente maiuscolo forzato).
 - **Spiegazione:** stile `body` (DM Sans 18px), colore `text-body`; 4.4px sotto il nome.
 - Un'icona per voce e con un significato preciso: se una voce nuova non ha un'icona adatta, disegnala con le regole di `assets/Icons/README.md` prima di pubblicarla.
+- **Bottone (i):** accanto al nome di ogni voce può esserci il bottone informazioni (componente InfoRequisito), che apre un pannello con la spiegazione e le foto. Il nome e il bottone stanno sulla stessa riga, a 8px; la spiegazione va sotto, a tutta larghezza.

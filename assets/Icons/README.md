@@ -16,6 +16,13 @@ Icone dei requisiti del veicolo (componente **ListaRequisiti**):
 | `icona-radio-cb.svg` | Radio CB o PMR (ricetrasmittente) |
 | `icona-ganci-recupero.svg` | Ganci e attrezzature di recupero (grillo) |
 
+Icone di interfaccia:
+
+| File | Voce |
+|---|---|
+| `icona-info.svg` | Informazioni (cerchio con «i»): bottone del componente InfoRequisito |
+| `icona-chiudi.svg` | Chiudi (croce): chiusura dei pannelli |
+
 Icona di marca (eccezione alla regola delle icone di linea):
 
 | File | Voce |
