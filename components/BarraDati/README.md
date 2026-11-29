@@ -9,5 +9,5 @@ La fascia dei dati sotto la foto di apertura delle pagine itinerario. Mostra Esp
 - **Desktop (oltre 1024px):** i quattro dati su una riga, ciascuno largo quanto il suo testo (nessun valore va a capo), e la CTA a destra, a 50px.
 - **Tablet (fino a 1024px):** solo Esperienza e Prezzo, con la CTA a destra sulla stessa riga; padding verticale `space-12`.
 - **Mobile:** solo Esperienza e Prezzo, affiancati, e sotto la CTA a tutta larghezza; padding verticale e distanza tra dati e CTA `space-12`.
-- **Una sola CTA WhatsApp per pagina:** è questa. Le CTA «Scrivi a Roberto» dell'apertura, di «Prima di partire» e dell'offerta non si usano più. Nell'apertura resta la CTA a contorno «Scopri il percorso».
+- **Due posizioni per la stessa CTA:** nell'apertura c'è la CTA principale «Richiedi informazioni» con icona WhatsApp, accanto a «Scopri il percorso» a contorno. Quando la fascia si attacca in alto, l'apertura è già fuori dallo schermo e la stessa CTA compare nella fascia: resta una sola CTA piena per schermata. Le sezioni «Prima di partire» e offerta non hanno più una CTA propria.
 - La fascia compare e scompare senza animazione, quindi non serve una variante per `prefers-reduced-motion`.

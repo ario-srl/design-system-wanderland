@@ -29,6 +29,6 @@ La CTA che apre una chat WhatsApp porta il glifo ufficiale di WhatsApp prima del
 
 - Icona `assets/Icons/icona-whatsapp.svg`, 18 × 18px, nel colore del testo del bottone (`button-text`, bianco, sulla principale), senza cambi all'hover.
 - A sinistra dell'etichetta, a `space-10` (10px), centrata in verticale.
-- Padding verticale `space-16` (16px), così la CTA resta alta 50px; padding orizzontale come le altre CTA di pagina (`space-51`).
+- Padding verticale `space-16` (16px), così la CTA resta alta 50px; padding orizzontale come le altre CTA di pagina: `space-42` e larghezza minima 249px nell'apertura, `space-51` altrove.
 - L'icona è decorativa: il testo dell'etichetta basta a dire dove porta il link.
 - Il glifo non si ridisegna, non si ricolora in verde e non si usa fuori dalle CTA WhatsApp.
