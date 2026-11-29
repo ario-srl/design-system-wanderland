@@ -16,4 +16,10 @@ Icone dei requisiti del veicolo (componente **ListaRequisiti**):
 | `icona-radio-cb.svg` | Radio CB o PMR (ricetrasmittente) |
 | `icona-ganci-recupero.svg` | Ganci e attrezzature di recupero (grillo) |
 
+Icona di marca (eccezione alla regola delle icone di linea):
+
+| File | Voce |
+|---|---|
+| `icona-whatsapp.svg` | Glifo ufficiale di WhatsApp, pieno (`fill="currentColor"`). Fonte: Meta, risorse del marchio WhatsApp (about.meta.com/brand/resources/whatsapp/whatsapp-brand), tracciato da Simple Icons 16.39.0. Solo nelle CTA WhatsApp (vedi Button) |
+
 Su WordPress il caricamento di SVG è disattivato finché non si installa un plugin che lo abilita. Fatto questo, i file vanno caricati e usati come elemento Icona di Elementor. Fino ad allora, sulle pagine le icone sono inserite in modo provvisorio come immagine in linea (`data:image/svg+xml`, codificata) nello pseudo-elemento `::before` della voce.

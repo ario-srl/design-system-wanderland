@@ -113,8 +113,10 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 - **Galleria**: carosello fotografico in prospettiva (coverflow) che scorre in continuo.
 - **ListaRequisiti**: requisiti del veicolo con un'icona dedicata per voce, nome in DM Sans Bold e spiegazione.
 - **BarraHero**: date e tappe in fondo alla foto di apertura delle pagine itinerario, sotto una linea di 1px; su mobile si dispongono in colonna, una sotto l'altra.
+- **BarraDati**: la fascia dei dati sotto la foto di apertura (Esperienza, Durata, Distanza, Prezzo). Scorrendo si attacca in alto e mostra la CTA «Richiedi informazioni» con l'icona WhatsApp, l'unica CTA WhatsApp della pagina.
 
 ## Icone
 
 - Icone di linea, 24 × 24 mostrate a 30px, tratto 1.6 arrotondato, senza riempimento, colore `navy` sulle sezioni chiare. I file sono nel gruppo `assets/Icons/`.
 - Un'icona per voce, con un significato concreto (per esempio lo schema del cambio per le marce ridotte). Non usare la spunta ✔ come icona.
+- Unica eccezione alle icone di linea: il glifo ufficiale di WhatsApp (`icona-whatsapp.svg`), pieno, solo dentro una CTA che apre una chat WhatsApp e nel colore del testo del bottone. Vedi il componente Button.

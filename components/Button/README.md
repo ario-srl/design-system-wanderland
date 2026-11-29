@@ -22,3 +22,13 @@ I bottoni delle pagine del sito (apertura, «Prima di partire», offerta), fuori
 - **A contorno** (solo su sezioni scure o sulla foto dell'apertura, accanto alla principale): sfondo trasparente, bordo 1px `button-outline-border` (`gold`), testo `button-outline-text` (`gold`); padding 17px × 41px per compensare il bordo, così è alta 50px come la principale. Hover e focus: si riempie di `button-outline-hover-bg` (`gold`) con testo `button-outline-hover-text` (`navy`); transizione di sfondo e colore 0.2s.
 - **Disabilitata** (posti esauriti): sfondo `button-disabled-bg`, testo bianco, etichetta «Sold out», nessun hover.
 - Una sola CTA piena per schermata; nell'apertura si affiancano la principale e quella a contorno, con 17px di distanza. Su mobile vanno in colonna, a 19px di distanza, e hanno **la stessa larghezza**: entrambe a tutta la larghezza del contenuto, allineate ai margini del testo.
+
+### CTA con icona WhatsApp
+
+La CTA che apre una chat WhatsApp porta il glifo ufficiale di WhatsApp prima dell'etichetta («Richiedi informazioni»).
+
+- Icona `assets/Icons/icona-whatsapp.svg`, 18 × 18px, nel colore del testo del bottone (`button-text`, bianco, sulla principale), senza cambi all'hover.
+- A sinistra dell'etichetta, a `space-10` (10px), centrata in verticale.
+- Padding verticale `space-16` (16px), così la CTA resta alta 50px; padding orizzontale come le altre CTA di pagina (`space-51`).
+- L'icona è decorativa: il testo dell'etichetta basta a dire dove porta il link.
+- Il glifo non si ridisegna, non si ricolora in verde e non si usa fuori dalle CTA WhatsApp.
