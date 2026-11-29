@@ -19,6 +19,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - Il bottone principale è `button-bg` con testo `button-text`. Il bottone secondario "Indietro" vive solo su sezioni scure e usa `button-secondary-bg` e `button-secondary-border`. Tutti i bottoni hanno sempre `radius-pill`.
 - I campi del form sono un bordino `field-border` di 1px su `field-bg` trasparente (19%; il select 12%, `field-select-bg`), con `radius-field`. Radio e checkbox usano `field-check` (#D2C8BB), mai blu.
 - Oro (`gold`, `gold-glow`, `gold-light`, `gold-deep`) e salvia (`sage`) servono ad azioni, alla parola evidenziata e (solo `gold`) agli eyebrow, mai come sfondo di sezione.
+- Unica eccezione alla palette: `whatsapp-green` (#25D366), solo come sfondo del pulsante WhatsApp fisso su mobile (componente WhatsAppFisso).
 - I colori del logo (`forest`, `ember`, `stone`) sono decorativi. `forest` si usa solo su sezioni chiare; `ember` e `stone` non vanno usati per testo piccolo.
 - Tre coppie sono sotto la soglia 4.5:1 e restano esatte: `slate-70` come testo corrente sulle sezioni chiare (3.7-4.1:1), `button-text` bianco su `button-bg` (2.3:1) e gli eyebrow `gold` sulle sezioni chiare (2.0-2.3:1). Se ti serve la leggibilità piena, usa `slate` (solido) per il corpo e `navy` sul bottone (7.0:1), e dichiaralo.
 
@@ -112,6 +113,7 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 - **GradientWord**: parola evidenziata in corsivo con gradiente nell'H1.
 - **Galleria**: carosello fotografico in prospettiva (coverflow) che scorre in continuo.
 - **ListaRequisiti**: requisiti del veicolo con un'icona dedicata per voce, nome in DM Sans Bold e spiegazione.
+- **WhatsAppFisso**: pulsante tondo verde di WhatsApp fisso in basso a destra, solo su mobile.
 - **BarraHero**: date e tappe in fondo alla foto di apertura delle pagine itinerario, sotto una linea di 1px; su mobile si dispongono in colonna, una sotto l'altra.
 - **BarraDati**: la fascia dei dati sotto la foto di apertura (Esperienza, Durata, Distanza, Prezzo). Scorrendo si attacca in alto e mostra la CTA «Richiedi informazioni» con l'icona WhatsApp, la stessa dell'apertura.
 
