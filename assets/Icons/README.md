@@ -23,16 +23,19 @@ Icone di interfaccia:
 | `icona-info.svg` | Informazioni (cerchio con «i»): bottone del componente InfoRequisito |
 | `icona-chiudi.svg` | Chiudi (croce): chiusura dei pannelli |
 | `icona-freccia-giu.svg` | Freccia in giù: apertura di un select o di un sottomenu (FiltriCatalogo, MenuEsperienze), mostrata a 14px |
+| `icona-freccia-sinistra.svg` | Freccia a sinistra: mese precedente nel calendario del catalogo (CardCatalogo), mostrata a 18px |
+| `icona-freccia-destra.svg` | Freccia a destra: mese successivo nel calendario del catalogo (CardCatalogo), mostrata a 18px |
 
 Icone dei dati del catalogo (componente **CardCatalogo**):
 
 | File | Voce |
 |---|---|
-| `icona-calendario.svg` | Prossima partenza (calendario); anche nel bottone «Vedi le partenze» |
+| `icona-calendario.svg` | Prossima partenza (calendario); anche nel bottone «Vedi le partenze» e nella voce «Calendario» di «Mostra come» |
 | `icona-distanza.svg` | Distanza (percorso tra due punti); anche nel bottone «Guarda il percorso» |
 | `icona-fuoristrada.svg` | Percentuale di fuoristrada (ruota vista di fronte) |
 | `icona-pernotto.svg` | Pernotto incluso (letto) |
 | `icona-pasti.svg` | Pasti inclusi (forchetta e coltello) |
+| `icona-lista.svg` | Lista (tre righe con un punto): voce «Lista» di «Mostra come» nella vista «Partenze» (FiltriCatalogo), mostrata a 16px |
 
 Icona di marca (eccezione alla regola delle icone di linea):
 

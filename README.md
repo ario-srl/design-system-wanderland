@@ -22,7 +22,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - La scala della difficoltà (`difficolta-1` … `difficolta-5`, dal verde all'arancio del logo) è solo grafica: colora le barre del livello nel catalogo, mai testo o sfondi di sezione. Il livello è sempre scritto accanto.
 - Unica eccezione alla palette: `whatsapp-green` (#25D366), solo come sfondo del pulsante WhatsApp fisso su mobile e tablet (componente WhatsAppFisso).
 - I colori del logo (`forest`, `ember`, `stone`) sono decorativi. `forest` si usa solo su sezioni chiare; `ember` e `stone` non vanno usati per testo piccolo.
-- Tre coppie sono sotto la soglia 4.5:1 e restano esatte: `slate-70` come testo corrente sulle sezioni chiare (3.7-4.1:1), `button-text` bianco su `button-bg` (2.3:1) e gli eyebrow `gold` sulle sezioni chiare (2.0-2.3:1). Se ti serve la leggibilità piena, usa `slate` (solido) per il corpo e `navy` sul bottone (7.0:1), e dichiaralo.
+- Tre coppie sono sotto la soglia 4.5:1 e restano esatte: `slate-70` come testo corrente sulle sezioni chiare (3.7-4.1:1), `button-text` bianco su `button-bg` (2.3:1) e gli eyebrow `gold` sulle sezioni chiare (2.0-2.3:1). Se ti serve la leggibilità piena, usa `slate` (solido) per il corpo e `navy` sul bottone (7.0:1), e dichiaralo. Sotto soglia anche il testo `calendario-evento-text` sulle partenze esaurite del calendario (3.7:1), mantenuto dal design: lo stato è sempre scritto.
 
 ## Tipografia
 
@@ -121,8 +121,8 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 - **WhatsAppFisso**: pulsante tondo verde di WhatsApp fisso in basso a destra, su mobile e tablet.
 - **BarraHero**: date e tappe in fondo alla foto di apertura delle pagine itinerario, sotto una linea di 1px; su mobile si dispongono in colonna, una sotto l'altra.
 - **BarraDati**: la fascia dei dati sotto la foto di apertura (Esperienza, Durata, Distanza, Prezzo). Scorrendo si attacca in alto e mostra la CTA «Richiedi informazioni» con l'icona WhatsApp, la stessa dell'apertura.
-- **CardCatalogo**: card di un itinerario nel catalogo di una linea e riga della vista «Partenze», con la scala della difficoltà e l'avviso «Avvisami» per i weekend esauriti.
-- **FiltriCatalogo**: apertura del catalogo (percorso, titolo, foto), filtri a pillola, conteggio e selettore «Itinerari» / «Partenze».
+- **CardCatalogo**: card di un itinerario nel catalogo di una linea, riga e calendario mensile della vista «Partenze», con la scala della difficoltà e l'avviso «Avvisami» per i weekend esauriti.
+- **FiltriCatalogo**: apertura del catalogo (percorso, titolo, foto), filtri a pillola, conteggio, selettore «Itinerari» / «Partenze» e, nella vista «Partenze», «Lista» / «Calendario».
 - **MenuEsperienze**: voce «Esperienze» dell'intestazione con il sottomenu delle tre linee e le stesse chip di stato della home.
 
 ## Icone
