@@ -18,6 +18,7 @@ I filtri del catalogo di una linea (per esempio `/weekends/`), il conteggio dei 
 - Sotto i filtri, a 24px: una riga con il conteggio a sinistra e il selettore della vista a destra (va a capo quando non c'è spazio, 16px), 20px di spazio e una linea 1px `section-divider` sotto.
 - **Conteggio** in `valore-dato`: «2 itinerari» / «1 itinerario» nella vista «Itinerari», «2 partenze» / «1 partenza» nella vista «Partenze». Si aggiorna a ogni filtro (`aria-live="polite"`).
 - **«Vedi per»** in `caption` `slate`, a 12px dal selettore. Il selettore è una pillola con bordo 1px `list-divider` e padding 4px che contiene due voci, «Itinerari» e «Partenze»: alte 36px, padding 0 18px, `radius-pill`, testo `filtro`; la voce scelta ha fondo `filtro-attivo-bg` e testo `filtro-attivo-text`, l'altra è trasparente con testo `navy`. Ogni voce è un bottone con `aria-pressed`.
+- **«Mostra come»** (solo nella vista «Partenze»): sopra l'elenco, a 28px dalla linea, una riga allineata a destra (va a capo quando non c'è spazio) con «Mostra come» in `caption` `slate` a 12px da un selettore uguale a «Vedi per» con due voci, «Lista» e «Calendario». Ogni voce ha la sua icona a 16px a 8px dal testo, nel colore del testo (`icona-lista`, `icona-calendario`); il gruppo ha l'etichetta «Mostra le partenze come». La lista è la voce iniziale; il calendario è descritto in CardCatalogo.
 - **Nessun risultato:** «Nessun weekend con questi filtri, per ora.» in `body`, `text-body`, 48px sotto la linea.
 
 ## Percorso (breadcrumb)

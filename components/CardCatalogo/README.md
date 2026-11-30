@@ -1,4 +1,4 @@
-La card di un itinerario nel catalogo di una linea (per esempio `/weekends/`), con la sua variante a riga per la vista «Partenze». Ogni card porta a una pagina itinerario.
+La card di un itinerario nel catalogo di una linea (per esempio `/weekends/`), con la sua variante a riga e il calendario per la vista «Partenze». Ogni card porta a una pagina itinerario.
 
 **Cosa fornisce chi lo usa:** foto, titolo e regioni dell'itinerario, prossima partenza, distanza, percentuale di fuoristrada, livello di difficoltà (1-5), pernotto e pasti inclusi, prezzo per pilota e veicolo, stato (posti disponibili o esauriti) e link alla pagina itinerario.
 
@@ -25,6 +25,19 @@ Un elenco a 20px tra le righe, 36px sopra. Ogni riga: sfondo `card-bg`, bordo 1p
   2. Regioni in `etichetta-dato`, titolo `h4` a 6px; a 14px i dati in fila (`dato-giorno`, 24px tra i dati, icone a 20px a 8px dal testo): distanza, «85% fuoristrada», difficoltà con la scala piccola.
   3. Prezzo in `prezzo-card` (colonna di 110px) e CTA a tutta la colonna, centrati in verticale, 24px tra prezzo e CTA.
 - **Fino a 1024px:** le tre colonne vanno una sotto l'altra, a 24px. Su mobile (fino a 767px) anche prezzo e CTA vanno uno sotto l'altro, a 12px.
+
+## Calendario (vista «Partenze»)
+
+La seconda forma della vista «Partenze», scelta con «Mostra come» (vedi FiltriCatalogo). Mostra le stesse partenze della lista, con gli stessi filtri, su una griglia mensile.
+
+- **Contenitore:** 20px sotto «Mostra come», come la lista. Sfondo `card-bg`, bordo 1px `card-border`, raggio `radius-box`, padding 24px × 28px.
+- **Testa:** mese e anno in `h4` («Gennaio 2027», `aria-live="polite"`) a sinistra; a destra, a 8px l'uno dall'altro, due bottoni tondi 44 × 44px come quello di chiusura (bordo 1px `list-divider`, fondo `button-light-bg`, hover del bordo `navy`, focus `focus-light`) con `icona-freccia-sinistra` e `icona-freccia-destra` a 18px; etichette «Mese precedente» e «Mese successivo». 16px sotto la testa.
+- **Giorni della settimana:** sette colonne uguali, da lunedì a domenica («Lun» … «Dom»), in `etichetta-dato`, padding 0 10px 10px.
+- **Settimane:** una riga per settimana, con una linea 1px `card-border` sopra. Ogni giorno è una cella con il numero in `giorno-calendario` in alto a sinistra (padding 8px 10px) e una linea 1px `card-border` a sinistra, tranne il lunedì; i giorni del mese precedente e successivo che completano la settimana sono in `calendario-giorno-fuori`. La riga ha 34px per i numeri e almeno 62px per le partenze.
+- **Partenza:** un blocco che copre i giorni del weekend (sabato e domenica), sotto i numeri: margine 0 6px 8px, padding 10px 12px, raggio `radius-card`, 2px fra le due righe. Prima riga il nome in `evento-calendario`, seconda riga prezzo e stato in `evento-calendario-nota` («€280 · Posti liberi», «€250 · Sold out»); se non entrano finiscono con i puntini. Fondo `calendario-evento-bg` se ci sono posti, `calendario-evento-esaurito-bg` se è esaurita; testo `calendario-evento-text`. È un link alla pagina itinerario (opacità 0.9 al passaggio, transizione 0.2s `ease`; focus 2px `gold` a 2px) con un'etichetta completa per i lettori di schermo (nome, date, prezzo e stato). Una partenza che passa da una settimana all'altra si divide su due righe.
+- **Mese iniziale:** quello della prima partenza fra quelle che passano i filtri; senza partenze datate, il mese corrente. Le frecce cambiano mese di uno alla volta.
+- **Senza data in programma:** se uno o più weekend non hanno una data, sotto la griglia, a 20px e con una linea 1px `card-border` sopra e 20px di spazio, l'etichetta «Senza data in programma» in `etichetta-dato` e, a 12px, l'elenco (12px tra le voci). Ogni voce: il nome in `h4` a sinistra e la CTA di attesa «Avvisami» (vedi Button, padding 0 32px) a destra, sulla stessa riga quando c'è spazio (12px × 24px). «Avvisami» si comporta come nella riga: riporta alla vista «Itinerari» e apre il modulo della card.
+- **Filtri e conteggio:** valgono come per la lista; il conteggio resta «N partenze».
 
 ## Scala della difficoltà
 
