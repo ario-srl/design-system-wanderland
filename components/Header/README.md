@@ -1,0 +1,33 @@
+L'intestazione delle pagine con foto o video di apertura: logo a sinistra, link a destra. Su desktop resta attaccata in alto mentre si scorre e passa dalla versione trasparente sulla foto all'effetto vetro chiaro, lo stesso della fascia dei dati (BarraDati).
+
+**Cosa fornisce chi lo usa:** gli indirizzi delle voci e lo stato delle linee nel sottomenu «Esperienze» (vedi MenuEsperienze).
+
+## Struttura
+
+- **Logo** a sinistra, largo 148px, link alla home. **Voci** a destra, a 36px l'una dall'altra, in quest'ordine: Manifesto, Come viaggiamo, Esperienze (con il sottomenu, vedi MenuEsperienze), Chi siamo. Stile `nav-link` (DM Sans Medium 16px), nessuna sottolineatura.
+- La fascia interna è larga al massimo 1200px, centrata, con 28px sopra e sotto e 24px ai lati: l'intestazione è alta circa 80px.
+- Sta sopra la foto o il video di apertura, senza spingere giù il contenuto.
+
+## In cima alla pagina (sulla foto di apertura)
+
+- Fondo trasparente, logo sabbia con la scritta, voci in `nav-link` (`sand-96`), che al passaggio del mouse diventano `nav-link-hover` (`white`).
+
+## Attaccata in alto (solo desktop, oltre 1024px)
+
+- L'intestazione è fissa in alto (`position: fixed`; sotto la barra di amministrazione di WordPress quando c'è) e resta visibile per tutta la pagina.
+- **Passaggio:** nei primi 120px di scorrimento passa gradualmente, insieme allo scorrimento e senza scatti, allo stato a vetro. Tornando in cima torna trasparente.
+- **Stato a vetro:** fondo `band-soft-vetro` (`band-soft` al 72%) con `backdrop-filter: saturate(180%) blur(20px)` e una linea di 1px `section-divider` sotto (ombra interna, non bordo, così l'altezza non cambia). È la stessa ricetta della fascia dei dati attaccata in alto.
+- **Logo a vetro:** il logo sabbia sfuma nel logo a colori con la scritta (`wanderland-logo-color-trim.png`: simbolo a colori e scritta `navy`), nella stessa posizione e alla stessa larghezza. Le due immagini sono sovrapposte; quella a colori è nascosta ai lettori di schermo (`aria-hidden`).
+- **Voci a vetro:** colore `nav-link-vetro` (`slate`, 8.9:1 su `band-soft`).
+- **Senza supporto alle animazioni legate allo scorrimento** (`animation-timeline: scroll()`): l'intestazione resta fissa e sempre a vetro, anche in cima.
+- **Senza supporto alla sfocatura:** fondo `band-soft` pieno.
+- Il sottomenu «Esperienze» resta quello scuro (`menu-bg`), anche sopra il vetro.
+
+## Tablet e mobile (fino a 1024px)
+
+- L'intestazione non si attacca in alto e non cambia: logo sabbia e bottone del menu, che apre il menu mobile a tutto schermo (vedi Navigazione nel README).
+
+## Movimento e accessibilità
+
+- Il passaggio a vetro segue lo scorrimento: non ha durata propria. Il cambio di colore delle voci al passaggio del mouse dura 0.2s `ease`.
+- Il focus da tastiera sulle voci resta il contorno 2px `sand` a 4px di distanza.
