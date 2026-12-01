@@ -145,9 +145,9 @@
   ],
   "lastChange": {
     "by": "Andrea",
-    "at": "2026-11-30T18:30:00Z",
+    "at": "2026-12-01T12:30:00Z",
     "via": "Claude (Claude Code)",
-    "note": "Catalogo /weekends/: vista «Partenze» come lista o calendario mensile («Mostra come»), token e stili del calendario, icone lista e frecce sinistra/destra"
+    "note": "Nuovo componente Header: intestazione attaccata in alto su desktop con effetto vetro chiaro, token nav-link-vetro, logo a colori con la scritta"
   },
   "layout": "files",
   "libraries": [],
