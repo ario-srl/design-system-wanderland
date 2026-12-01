@@ -4,17 +4,18 @@ La voce «Esperienze» dell'intestazione, con il sottomenu delle tre linee: Wand
 
 ## Intestazione (desktop, oltre 1024px)
 
-- «Esperienze» è una voce come le altre (`nav-link`, colore `nav-link`, hover `nav-link-hover`), in terza posizione: Manifesto, Come viaggiamo, Esperienze, Chi siamo. Accanto al testo, a 6px, `icona-freccia-giu` a 14px nel colore del testo.
+- «Esperienze» è una voce come le altre (`nav-link`, colore `nav-link`, hover `nav-link-hover`; sull'intestazione a vetro `nav-link-vetro` e `nav-link-vetro-hover`, vedi Header), in terza posizione: Manifesto, Come viaggiamo, Esperienze, Chi siamo. Accanto al testo, a 6px, `icona-freccia-giu` a 14px nel colore del testo.
 - È un bottone (`aria-expanded`, `aria-controls`): il sottomenu si apre al passaggio del mouse, al clic e con Invio o Spazio; si chiude uscendo con il mouse, con Esc (il focus torna su «Esperienze») o cliccando fuori.
-- Nella pagina di una linea, «Esperienze» è la voce corrente: colore `white` e `aria-current="page"` sul link della linea nel sottomenu.
-- **Sottomenu:** pannello sotto la voce, a 12px, allineato a sinistra, largo 280px; fondo `menu-bg`, raggio `radius-card` (14px), ombra `shadow-photo`, padding 8px. Una voce per linea, alta almeno 44px, padding 10px × 14px, raggio `radius-photo` (10px), testo `nav-link` in `nav-link`; al passaggio del mouse e al focus fondo `button-secondary-bg` e testo `nav-link-hover`.
+- Nella pagina di una linea, «Esperienze» è la voce corrente: colore `nav-link-hover` in cima, `nav-link-vetro-hover` a vetro, e `aria-current="page"` sul link della linea nel sottomenu, che resta in `nav-link-vetro-hover`.
+- **Sottomenu in vetro chiaro:** pannello sotto la voce, a 12px, allineato a sinistra, largo 280px; fondo `band-soft-vetro` con `backdrop-filter: saturate(180%) blur(20px)` (la stessa ricetta dell'intestazione a vetro e della fascia dei dati), filo di luce 1px `vetro-bordo-luce` all'interno del bordo, ombra `shadow-photo`, raggio `radius-card` (14px), padding 8px. È in vetro chiaro sempre, anche in cima sopra la foto o il video. Senza supporto alla sfocatura, fondo `band-soft` pieno.
+- Una voce per linea, alta almeno 44px, padding 10px × 14px, testo `nav-link-vetro`. Al passaggio del mouse e al focus cambia solo il colore del testo, in `nav-link-vetro-hover` (`navy`): nessun fondo e nessun bordo. Il focus da tastiera aggiunge il contorno 2px `navy` (`focus-light`) a 2px di distanza.
 - Ogni voce mostra il nome della linea («Labs», «Weekends», «Expeditions») e, a 10px, la chip di stato della home (`chip-linea`):
   - **In arrivo** (Labs): fondo `chip-in-arrivo-bg`, testo `white`.
-  - **Prossimamente** (Expeditions): bordo 1px tratteggiato e testo `sand-96` (sulla sezione scura).
+  - **Prossimamente** (Expeditions): bordo 1px tratteggiato e testo `navy`, la versione chiara della chip (nel menu mobile, sulla sezione scura, resta `sand-96`).
   - **Linea disponibile** (Weekends): nessuna chip; la voce è un link alla pagina della linea (`/weekends/`).
 - Le linee senza pagina non sono link: sono testo, non ricevono il focus e non cambiano al passaggio del mouse.
 - Tra la voce e il pannello c'è una fascia invisibile di 12px, così il pannello non si chiude mentre il mouse ci arriva.
-- Movimento: il pannello compare in dissolvenza con 4px di spostamento verso il basso, 0.2s `ease`; con `prefers-reduced-motion` compare senza animazione.
+- **Movimento:** il pannello scende: compare in dissolvenza spostandosi di 10px verso il basso e passando dal 98% al 100% della grandezza, a partire dall'angolo in alto a sinistra, in 320ms con la curva `cubic-bezier(.2,.8,.2,1)` (la stessa delle card a ventaglio). Con `prefers-reduced-motion` compare senza animazione.
 
 ## Menu mobile (fino a 1024px)
 

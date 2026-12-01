@@ -18,10 +18,12 @@ L'intestazione delle pagine con foto o video di apertura: logo a sinistra, link 
 - **Passaggio:** nei primi 120px di scorrimento passa gradualmente, insieme allo scorrimento e senza scatti, allo stato a vetro. Tornando in cima torna trasparente.
 - **Stato a vetro:** fondo `band-soft-vetro` (`band-soft` al 72%) con `backdrop-filter: saturate(180%) blur(20px)` e una linea di 1px `section-divider` sotto (ombra interna, non bordo, così l'altezza non cambia). È la stessa ricetta della fascia dei dati attaccata in alto.
 - **Logo a vetro:** il logo sabbia sfuma nel logo a colori con la scritta (`wanderland-logo-color-trim.png`: simbolo a colori e scritta `navy`), nella stessa posizione e alla stessa larghezza. Le due immagini sono sovrapposte; quella a colori è nascosta ai lettori di schermo (`aria-hidden`).
-- **Voci a vetro:** colore `nav-link-vetro` (`slate`, 8.9:1 su `band-soft`).
+- **Voci a vetro:** colore `nav-link-vetro` (`slate-70`, 4.0:1 su `band-soft`).
+- **Voce attiva:** al passaggio del mouse, al focus da tastiera e mentre il sottomenu «Esperienze» è aperto, la voce cambia solo colore: `nav-link-vetro-hover` (`navy`) sul vetro, `nav-link-hover` (`white`) in cima. Nessun fondo, nessuna pillola, nessun bordo.
 - **Senza supporto alle animazioni legate allo scorrimento** (`animation-timeline: scroll()`): l'intestazione resta fissa e sempre a vetro, anche in cima.
 - **Senza supporto alla sfocatura:** fondo `band-soft` pieno.
-- Il sottomenu «Esperienze» resta quello scuro (`menu-bg`), anche sopra il vetro.
+- **Livello del vetro:** fondo, sfocatura e linea stanno su uno strato dietro il contenuto dell'intestazione (in CSS un `::before`), non sull'intestazione stessa. Così il sottomenu può avere la sua sfocatura: un elemento sfocato dentro un altro elemento sfocato non sfoca la pagina.
+- Il sottomenu «Esperienze» è in vetro chiaro, con la stessa ricetta dell'intestazione, sia in cima sia a vetro: vedi MenuEsperienze.
 
 ## Tablet e mobile (fino a 1024px)
 
@@ -29,5 +31,5 @@ L'intestazione delle pagine con foto o video di apertura: logo a sinistra, link 
 
 ## Movimento e accessibilità
 
-- Il passaggio a vetro segue lo scorrimento: non ha durata propria. Il cambio di colore delle voci al passaggio del mouse dura 0.2s `ease`.
+- Il passaggio a vetro segue lo scorrimento: non ha durata propria. Il cambio di colore delle voci dura 0.2s `ease`.
 - Il focus da tastiera sulle voci resta il contorno 2px `sand` a 4px di distanza.
