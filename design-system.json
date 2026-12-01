@@ -145,9 +145,9 @@
   ],
   "lastChange": {
     "by": "Andrea",
-    "at": "2026-12-01T12:30:00Z",
+    "at": "2026-12-01T13:00:00Z",
     "via": "Claude (Claude Code)",
-    "note": "Nuovo componente Header: intestazione attaccata in alto su desktop con effetto vetro chiaro, token nav-link-vetro, logo a colori con la scritta"
+    "note": "Header e MenuEsperienze: voce attiva solo a colore (nav-link-vetro → nav-link-vetro-hover), sottomenu in vetro chiaro che scende all'apertura, token vetro-bordo-luce"
   },
   "layout": "files",
   "libraries": [],

@@ -102,7 +102,7 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 
 ## Navigazione
 
-- **Intestazione (desktop):** logo a sinistra e link a destra, distanziati di 36px, in quest'ordine: Manifesto, Come viaggiamo, Esperienze (con il sottomenu delle tre linee, vedi MenuEsperienze), Chi siamo. Sulle pagine senza foto di apertura (per esempio il catalogo) l'intestazione è una fascia `navy`. Stile `nav-link`: DM Sans Medium 16px, colore `nav-link` (`sand-96`), che diventa `white` al passaggio del mouse; nessuna sottolineatura. Da 1024px in giù i link si nascondono e compare il bottone del menu. Su desktop, nelle pagine con foto di apertura, l'intestazione resta attaccata in alto e scorrendo passa all'effetto vetro chiaro (vedi Header).
+- **Intestazione (desktop):** logo a sinistra e link a destra, distanziati di 36px, in quest'ordine: Manifesto, Come viaggiamo, Esperienze (con il sottomenu delle tre linee, vedi MenuEsperienze), Chi siamo. Sulle pagine senza foto di apertura (per esempio il catalogo) l'intestazione è una fascia `navy`. Stile `nav-link`: DM Sans Medium 16px, colore `nav-link` (`sand-96`), che diventa `white` al passaggio del mouse; nessuna sottolineatura. Da 1024px in giù i link si nascondono e compare il bottone del menu. Su desktop, nelle pagine con foto di apertura, l'intestazione resta attaccata in alto e scorrendo passa all'effetto vetro chiaro, con voci `nav-link-vetro` che diventano `nav-link-vetro-hover` (solo colore) e il sottomenu «Esperienze» in vetro chiaro (vedi Header e MenuEsperienze).
 - **Menu mobile:** pannello a tutto schermo con sfondo `menu-bg` (`navy` al 98%) e logo in alto. Le voci usano lo stile `menu-link` (DM Sans Medium 26px, `nav-link`), allineate a sinistra, con 20px sopra e sotto e un separatore 1px `menu-divider` tra l'una e l'altra.
 - Il menu si chiude con il bottone di chiusura, con il tasto Esc o toccando una voce. Mentre è aperto la pagina sotto non scorre e il focus passa al bottone di chiusura.
 - Le icone del menu (apri e chiudi) sono tracciate in `sand`.
@@ -123,8 +123,8 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 - **BarraDati**: la fascia dei dati sotto la foto di apertura (Esperienza, Durata, Distanza, Prezzo). Scorrendo si attacca in alto e mostra la CTA «Richiedi informazioni» con l'icona WhatsApp, la stessa dell'apertura.
 - **CardCatalogo**: card di un itinerario nel catalogo di una linea, riga e calendario mensile della vista «Partenze», con la scala della difficoltà e l'avviso «Avvisami» per i weekend esauriti.
 - **FiltriCatalogo**: apertura del catalogo (percorso, titolo, foto), filtri a pillola, conteggio, selettore «Itinerari» / «Partenze» e, nella vista «Partenze», «Lista» / «Calendario».
-- **Header**: intestazione con logo e voci; su desktop resta attaccata in alto e, scorrendo, passa dalla versione trasparente sulla foto all'effetto vetro chiaro con logo a colori e voci `nav-link-vetro`.
-- **MenuEsperienze**: voce «Esperienze» dell'intestazione con il sottomenu delle tre linee e le stesse chip di stato della home.
+- **Header**: intestazione con logo e voci; su desktop resta attaccata in alto e, scorrendo, passa dalla versione trasparente sulla foto all'effetto vetro chiaro con logo a colori; la voce attiva cambia solo colore.
+- **MenuEsperienze**: voce «Esperienze» dell'intestazione con il sottomenu in vetro chiaro delle tre linee, che scende all'apertura, e le stesse chip di stato della home.
 
 ## Icone
 
