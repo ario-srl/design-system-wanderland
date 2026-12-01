@@ -1,4 +1,4 @@
-L'intestazione delle pagine con foto o video di apertura: logo a sinistra, link a destra. Su desktop resta attaccata in alto mentre si scorre e passa dalla versione trasparente sulla foto all'effetto vetro chiaro, lo stesso della fascia dei dati (BarraDati).
+L'intestazione del sito: logo a sinistra, link a destra. Su desktop resta attaccata in alto mentre si scorre. Nelle pagine con foto o video di apertura passa dalla versione trasparente sulla foto all'effetto vetro chiaro, lo stesso della fascia dei dati (BarraDati); nelle pagine senza foto di apertura è a vetro chiaro fin dall'inizio.
 
 **Cosa fornisce chi lo usa:** gli indirizzi delle voci e lo stato delle linee nel sottomenu «Esperienze» (vedi MenuEsperienze).
 
@@ -25,9 +25,16 @@ L'intestazione delle pagine con foto o video di apertura: logo a sinistra, link 
 - **Livello del vetro:** fondo, sfocatura e linea stanno su uno strato dietro il contenuto dell'intestazione (in CSS un `::before`), non sull'intestazione stessa. Così il sottomenu può avere la sua sfocatura: un elemento sfocato dentro un altro elemento sfocato non sfoca la pagina.
 - Il sottomenu «Esperienze» è in vetro chiaro, con la stessa ricetta dell'intestazione, sia in cima sia a vetro: vedi MenuEsperienze.
 
+## Pagine senza foto di apertura (catalogo, solo desktop)
+
+- L'intestazione sta in cima alla pagina, prima del contenuto (non sopra una foto), e resta attaccata in alto scorrendo (`position: sticky`): il contenuto parte sotto e non viene coperto all'apertura.
+- È sempre nello stato a vetro: fondo `band-soft-vetro` con `saturate(180%) blur(20px)` e linea `section-divider`, logo a colori con la scritta, voci `nav-link-vetro` che diventano `nav-link-vetro-hover`.
+- La voce della sezione corrente (per esempio «Esperienze» nel catalogo di una linea) resta in `nav-link-vetro-hover`.
+- Stessa altezza delle altre pagine: 28px sopra e sotto; i margini laterali seguono quelli del contenuto della pagina.
+
 ## Tablet e mobile (fino a 1024px)
 
-- L'intestazione non si attacca in alto e non cambia: logo sabbia e bottone del menu, che apre il menu mobile a tutto schermo (vedi Navigazione nel README).
+- L'intestazione non si attacca in alto e non cambia: logo sabbia e bottone del menu, che apre il menu mobile a tutto schermo (vedi Navigazione nel README). Sulle pagine senza foto di apertura resta la fascia `navy`.
 
 ## Movimento e accessibilità
 
