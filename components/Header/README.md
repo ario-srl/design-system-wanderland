@@ -30,11 +30,12 @@ L'intestazione del sito: logo a sinistra, link a destra. Su desktop resta attacc
 - L'intestazione sta in cima alla pagina, prima del contenuto (non sopra una foto), e resta attaccata in alto scorrendo (`position: sticky`): il contenuto parte sotto e non viene coperto all'apertura.
 - È sempre nello stato a vetro: fondo `band-soft-vetro` con `saturate(180%) blur(20px)` e linea `section-divider`, logo a colori con la scritta, voci `nav-link-vetro` che diventano `nav-link-vetro-hover`.
 - La voce della sezione corrente (per esempio «Esperienze» nel catalogo di una linea) resta in `nav-link-vetro-hover`.
-- Stessa altezza delle altre pagine: 28px sopra e sotto; i margini laterali seguono quelli del contenuto della pagina.
+- Stessa posizione delle altre pagine: fascia interna larga al massimo 1200px, centrata, con 28px sopra e sotto e 24px ai lati, a tutte le larghezze. I margini laterali non seguono quelli del contenuto della pagina: logo e bottone del menu stanno nello stesso punto in ogni pagina, così passando da una pagina all'altra l'intestazione non si sposta.
 
 ## Tablet e mobile (fino a 1024px)
 
 - L'intestazione non si attacca in alto e non cambia: logo sabbia e bottone del menu, che apre il menu mobile a tutto schermo (vedi Navigazione nel README). Sulle pagine senza foto di apertura resta la fascia `navy`.
+- Stessa posizione in tutte le pagine, anche nel catalogo: 28px sopra e sotto, 24px ai lati.
 
 ## Movimento e accessibilità
 
