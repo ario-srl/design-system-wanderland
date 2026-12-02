@@ -40,4 +40,4 @@ L'intestazione del sito: logo a sinistra, link a destra. Su desktop resta attacc
 ## Movimento e accessibilità
 
 - Il passaggio a vetro segue lo scorrimento: non ha durata propria. Il cambio di colore delle voci dura 0.2s `ease`.
-- Il focus da tastiera sulle voci resta il contorno 2px `sand` a 4px di distanza.
+- Il focus da tastiera su voci, logo e bottone del menu ha lo stesso aspetto dell'hover (vedi «Voce attiva»): nessun contorno, nessuna ombra.

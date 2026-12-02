@@ -145,9 +145,9 @@
   ],
   "lastChange": {
     "by": "Andrea",
-    "at": "2026-12-02T22:30:00Z",
+    "at": "2026-12-02T23:00:00Z",
     "via": "Claude (Claude Code)",
-    "note": "FormField: stato d'errore dei campi con messaggio in pagina; nuovi colori ember-light ed ember-deep e token field-error e field-light-error"
+    "note": "Focus da tastiera: su CTA, intestazione e menu uguale all'hover, senza contorno (anti-pattern)"
   },
   "layout": "files",
   "libraries": [],
