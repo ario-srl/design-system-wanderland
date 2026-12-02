@@ -145,9 +145,9 @@
   ],
   "lastChange": {
     "by": "Andrea",
-    "at": "2026-12-01T13:30:00Z",
+    "at": "2026-12-02T21:00:00Z",
     "via": "Claude (Claude Code)",
-    "note": "Header: nelle pagine senza foto di apertura (catalogo) su desktop è attaccato in alto e sempre a vetro chiaro, al posto della fascia navy"
+    "note": "Header: stessa posizione in tutte le pagine (24px ai lati, anche nel catalogo). CardCatalogo: su mobile intestazione su una colonna e dati a misura del testo"
   },
   "layout": "files",
   "libraries": [],
