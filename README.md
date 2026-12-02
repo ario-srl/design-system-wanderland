@@ -59,7 +59,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - Le card a ventaglio si muovono con 420ms e curva `cubic-bezier(.2,.8,.2,1)`; con la stessa durata e la stessa curva si spostano i dati della fascia dei dati quando si attacca in alto (vedi BarraDati).
 - La galleria fotografica scorre in continuo, lineare, con un passaggio ogni 9s (vedi componente **Galleria**).
 - Transizioni di interfaccia, sempre con curva `ease`: colore dei link di navigazione 0.2s; sfondo (e colore) dei bottoni 0.2s; voci delle FAQ 0.3s per sfondo, bordo e ombra, 0.4s per lo spostamento.
-- Focus da tastiera sempre visibile: contorno 2px `sand` con distanza 4px sui link e sui bottoni del menu, 2px `gold` con distanza 2px sulle domande delle FAQ, 2px `navy` (`focus-light`) con distanza 2px su filtri e bottoni secondari delle sezioni chiare; sulle CTA il focus ha lo stesso aspetto dell'hover.
+- Focus da tastiera sempre visibile. Su CTA, logo, voci e bottoni dell'intestazione e del menu (anche mobile e sottomenu «Esperienze») il focus ha lo stesso aspetto dell'hover, senza contorno e senza ombra: un contorno su questi elementi è un anti-pattern. Il contorno resta solo dove non c'è uno stato di hover equivalente: 2px `gold` con distanza 2px sulle domande delle FAQ, 2px `navy` (`focus-light`) con distanza 2px su filtri e bottoni secondari delle sezioni chiare.
 - Rispetta sempre `prefers-reduced-motion`: niente animazioni, gradiente fermo, galleria ferma e scorrimento della pagina senza animazione.
 
 ## Logo e favicon
