@@ -20,3 +20,15 @@ Il campo di testo delle sezioni chiare (per esempio l'email di «Avvisami» nell
 - Placeholder in `field-light-placeholder` (`slate-70`), alla stessa misura del testo (es. «nome@esempio.it»).
 - Al focus il bordo diventa 2px `navy` (padding 9px × 13px, così il campo non si sposta), senza outline del browser.
 - Etichetta sopra il campo, collegata con `for`, in `valore-dato`.
+
+## Stato d'errore
+
+Vale per entrambi i campi, su sezione scura e su sezione chiara. I messaggi del browser (i fumetti di `required` e `type="email"`) non si usano: il modulo si controlla da sé (`novalidate`) e mostra gli errori nella pagina.
+
+- **Quando:** dopo che si preme il bottone che manda avanti o invia il modulo («Procedi», «Iscriviti», «Avvisami»), non mentre si scrive. Quando il campo torna valido, l'errore sparisce subito.
+- **Campo:** bordo 2px `field-error` (sezioni scure) o `field-light-error` (sezioni chiare), con il padding ridotto di 1px come al focus, così il campo non si sposta. Il campo ha `aria-invalid="true"`.
+- **Messaggio:** sotto il campo, a 6px, in DM Sans 14px, nello stesso colore del bordo. Dice cosa fare, non cosa è andato storto: «Inserisci un'email valida», «Scegli la regione», «Scrivi il tuo nome». Il messaggio è collegato al campo con `aria-describedby` ed è sempre scritto: l'errore non si segnala mai solo con il colore.
+- **Focus:** dopo il tentativo d'invio il focus va sul primo campo non valido. Radio e checkbox obbligatori hanno il messaggio sotto il gruppo, collegato al gruppo (`fieldset` o `role="radiogroup"`).
+- **Contrasto:** `field-error` 8.5:1 su `umber`, 7.7:1 su `navy`; `field-light-error` 6.6:1 su `white`. Sopra una foto scurita vale `field-error`.
+- **Movimento:** nessuna animazione, nessuno scuotimento del campo.
+

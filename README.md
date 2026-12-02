@@ -22,6 +22,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - La scala della difficoltà (`difficolta-1` … `difficolta-5`, dal verde all'arancio del logo) è solo grafica: colora le barre del livello nel catalogo, mai testo o sfondi di sezione. Il livello è sempre scritto accanto.
 - Unica eccezione alla palette: `whatsapp-green` (#25D366), solo come sfondo del pulsante WhatsApp fisso su mobile e tablet (componente WhatsAppFisso).
 - I colori del logo (`forest`, `ember`, `stone`) sono decorativi. `forest` si usa solo su sezioni chiare; `ember` e `stone` non vanno usati per testo piccolo.
+- Gli errori dei campi usano due varianti di `ember`: `ember-light` sulle sezioni scure ed `ember-deep` su quelle chiare (vedi FormField, «Stato d'errore»). Non si usano per altro.
 - Tre coppie sono sotto la soglia 4.5:1 e restano esatte: `slate-70` come testo corrente sulle sezioni chiare (3.7-4.1:1), `button-text` bianco su `button-bg` (2.3:1) e gli eyebrow `gold` sulle sezioni chiare (2.0-2.3:1). Se ti serve la leggibilità piena, usa `slate` (solido) per il corpo e `navy` sul bottone (7.0:1), e dichiaralo. Sotto soglia anche il testo `calendario-evento-text` sulle partenze esaurite del calendario (3.7:1), mantenuto dal design: lo stato è sempre scritto.
 
 ## Tipografia
@@ -112,7 +113,7 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 ## Componenti
 
 - **Button**: bottone principale e secondario del form multistep, CTA di pagina (anche nelle card, con la variante di attesa «Avvisami») e bottone secondario chiaro.
-- **FormField**: campo di testo, select ed etichette radio su sezione scura; campo di testo su sezione chiara.
+- **FormField**: campo di testo, select ed etichette radio su sezione scura; campo di testo su sezione chiara; stato d'errore con messaggio sotto il campo.
 - **PolaroidCard**: card polaroid con foto e caption "Wanderland **Linea**".
 - **GradientWord**: parola evidenziata in corsivo con gradiente nell'H1.
 - **Galleria**: carosello fotografico in prospettiva (coverflow) che scorre in continuo.
