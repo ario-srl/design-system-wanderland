@@ -34,7 +34,7 @@ L'intestazione del sito: logo a sinistra, link a destra. Su desktop resta attacc
 
 ## Tablet e mobile (fino a 1024px)
 
-- L'intestazione non si attacca in alto e non cambia: logo sabbia e bottone del menu, che apre il menu mobile a tutto schermo (vedi Navigazione nel README). Sulle pagine senza foto di apertura resta la fascia `navy`.
+- L'intestazione non si attacca in alto: logo e bottone del menu, che apre il menu mobile a tutto schermo in vetro chiaro (vedi Navigazione nel README). Sulla foto di apertura è trasparente con logo sabbia e icona `sand`; sulle pagine senza foto di apertura è a vetro chiaro come su desktop (`band-soft-vetro` con sfocatura, linea `section-divider` sotto), con logo a colori e icona `navy`.
 - Stessa posizione in tutte le pagine, anche nel catalogo: 28px sopra e sotto, 24px ai lati.
 
 ## Movimento e accessibilità

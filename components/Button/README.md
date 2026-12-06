@@ -19,7 +19,7 @@ I bottoni delle pagine del sito (apertura, «Prima di partire», offerta), fuori
 - Etichetta stile `button-cta`: DM Sans Black 900, 14px, interlinea 14px, tracking 1.5px, sempre in maiuscolo via CSS (scrivi il testo normalmente: «Scrivi a Roberto»). Verbi brevi all'imperativo; l'unica eccezione è «Sold out».
 - Alta 50px su tutti i dispositivi: padding verticale 18px, orizzontale `space-42` (42px) nell'apertura e `space-51` (51px) nelle altre sezioni. Nell'apertura la CTA principale è larga almeno 249px. Raggio `radius-pill`.
 - **Principale:** sfondo `button-bg` (`gold`), testo `button-text` bianco (2.3:1, valore mantenuto); hover e focus `button-hover-bg` (`gold-deep`), transizione dello sfondo 0.2s.
-- **A contorno** (solo su sezioni scure o sulla foto dell'apertura, accanto alla principale): sfondo trasparente, bordo 1px `button-outline-border` (`gold`), testo `button-outline-text` (`gold`); padding 17px × 41px per compensare il bordo, così è alta 50px come la principale. Hover e focus: si riempie di `button-outline-hover-bg` (`gold`) con testo `button-outline-hover-text` (`navy`); transizione di sfondo e colore 0.2s.
+- **A contorno** (solo su sezioni scure o sulla foto dell'apertura, accanto alla principale): sfondo trasparente, bordo 1px `button-outline-border` (`gold`), testo `button-outline-text` (`gold`); padding 17px × 41px per compensare il bordo, così è alta 50px come la principale. Hover e focus: diventa uguale alla principale in hover, cioè fondo e bordo `button-outline-hover-bg` (`gold-deep`) con testo `button-outline-hover-text` (`white`); transizione di sfondo, bordo e colore 0.2s. Così le due CTA dell'apertura, attive, sono identiche.
 - **Disabilitata** (posti esauriti): sfondo `button-disabled-bg`, testo bianco, etichetta «Sold out», nessun hover.
 - Una sola CTA piena per schermata; nell'apertura si affiancano la principale e quella a contorno, con 17px di distanza. Su mobile vanno in colonna, a 19px di distanza, e hanno **la stessa larghezza**: entrambe a tutta la larghezza del contenuto, allineate ai margini del testo.
 
@@ -48,5 +48,5 @@ Il bottone secondario delle sezioni chiare (per esempio «Vedi 1 partenza», «G
 - Alto 50px, `radius-pill`, fondo `button-light-bg` (`white`), bordo 1px `list-divider`, testo `nav-link` (DM Sans Medium 16px) in `navy`.
 - Icona di linea a 22px a sinistra dell'etichetta, a 10px, nel colore del testo.
 - Hover: il bordo diventa `button-light-hover-border` (`navy`), transizione 0.2s `ease`.
-- Focus da tastiera: contorno `focus-light` (2px `navy` a 2px).
+- Focus da tastiera: come l'hover (bordo `navy`), senza contorno.
 - Il bottone tondo di chiusura (44 × 44px, `icona-chiudi` a 18px) usa gli stessi colori e stati.
