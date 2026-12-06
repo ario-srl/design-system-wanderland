@@ -34,10 +34,20 @@ L'intestazione del sito: logo a sinistra, link a destra. Su desktop resta attacc
 
 ## Tablet e mobile (fino a 1024px)
 
-- L'intestazione non si attacca in alto: logo e bottone del menu, che apre il menu mobile a tutto schermo in vetro chiaro (vedi Navigazione nel README). Sulla foto di apertura è trasparente con logo sabbia e icona `sand`; sulle pagine senza foto di apertura è a vetro chiaro come su desktop (`band-soft-vetro` con sfocatura, linea `section-divider` sotto), con logo a colori e icona `navy`.
+- Logo e bottone del menu, che apre il menu mobile a tutto schermo in vetro chiaro (vedi Navigazione nel README).
+- **In cima alla pagina** l'intestazione sta al suo posto e scorre via con la pagina. Sulla foto di apertura è trasparente con logo sabbia e icona `sand`; sulle pagine senza foto di apertura è a vetro chiaro come su desktop (`band-soft-vetro` con sfocatura, linea `section-divider` sotto), con logo a colori e icona `navy`.
+- **Compatta, quando si torna indietro:** su pagine lunghe il menu deve restare a portata di mano. Quando si scorre verso l'alto e l'intestazione è già uscita dallo schermo (più della sua altezza dalla cima), ricompare fissa in alto in versione compatta: alta 64px (10px sopra e sotto il bottone del menu, 24px ai lati), fondo `band-soft-vetro` con `backdrop-filter: saturate(180%) blur(20px)` e linea 1px `section-divider` sotto (ombra interna), logo a colori con la scritta e icona del menu `navy`. È la stessa ricetta dell'intestazione desktop a vetro. Sotto la barra di amministrazione di WordPress quando c'è.
+- **Si nasconde scorrendo verso il basso** e ricompare appena si torna a scorrere verso l'alto. Per non reagire ai piccoli movimenti del dito cambia stato solo dopo 8px di scorrimento nella stessa direzione. Tornando in cima riprende la versione di partenza, nella stessa posizione.
+- **Niente scroll-jacking:** l'intestazione segue lo scorrimento, non lo cambia e non lo blocca. **Niente salti:** non spinge il contenuto e non cambia l'altezza della pagina; compare, si compatta e si nasconde solo con spostamenti (`transform`). Sulle pagine senza foto di apertura resta nel flusso della pagina (`position: sticky`); sulle altre è fissa sopra la foto (`position: fixed`).
+- **Scorrimento breve o pagina corta:** finché l'intestazione è in vista non succede nulla; nelle pagine che non scorrono oltre la sua altezza non compare mai la versione compatta.
+- **Focus da tastiera:** se il focus arriva sul logo o sul bottone del menu mentre l'intestazione è nascosta, l'intestazione ricompare.
+- **Link a un'ancora della stessa pagina:** mentre la pagina scorre verso la sezione l'intestazione resta nascosta, così non copre il titolo d'arrivo.
+- **Menu aperto:** il menu mobile copre l'intestazione compatta; la pagina sotto non scorre, e alla chiusura l'intestazione resta com'era.
+- Non copre il pulsante WhatsApp fisso (in basso) né la fascia dei dati, che su tablet e mobile non si attacca in alto (vedi BarraDati).
 - Stessa posizione in tutte le pagine, anche nel catalogo: 28px sopra e sotto, 24px ai lati.
 
 ## Movimento e accessibilità
 
 - Il passaggio a vetro segue lo scorrimento: non ha durata propria. Il cambio di colore delle voci dura 0.2s `ease`.
+- Tablet e mobile: l'intestazione compatta entra e esce scivolando dall'alto in 0.2s `ease` (solo `transform`); nello stesso tempo il logo sabbia sfuma in quello a colori. Con `prefers-reduced-motion` compare e scompare senza animazione.
 - Il focus da tastiera su voci, logo e bottone del menu ha lo stesso aspetto dell'hover (vedi «Voce attiva»): nessun contorno, nessuna ombra.
