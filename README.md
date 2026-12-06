@@ -50,8 +50,49 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - Le card polaroid usano `radius-card` (14px) per la cornice e `radius-photo` (10px) per la foto, con `shadow-polaroid`; la card in primo piano usa `shadow-polaroid-active`.
 - Il box dei requisiti e la foto dell'offerta usano `radius-box` (25px); le slide della Galleria `radius-slide` (12px). Non uniformarli a `radius-card` o `radius-photo`.
 - Quando due card polaroid si sovrappongono, nessuna copre la caption dell'altra: in coppia sfalsata la prima (in alto a sinistra) sta sopra la seconda.
-- La spaziatura documentata è quella dei componenti noti: `space-10` nei campi, `space-12` tra bottoni, `space-14` e `space-26` nelle cornici e nei bottoni, `space-18` sui bottoni stretti. Non esiste una scala generale: non inventare passaggi intermedi.
 - Le foto hanno una leggera correzione: saturazione 0.95, contrasto 1.02.
+
+### Scala degli spazi
+
+Tutti gli spazi di impaginazione vengono da una sola scala, ricavata dalle misure del sito (dicembre 2026): passi di 8px, più 4, 6, 10, 12 e 20 per le distanze piccole. Valori: 4, 6, 8, 10, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 120 (`space-4` … `space-120`). Non usare valori fuori scala (25, 27, 45, 50, 145…): se una misura nuova non torna, prendi il passo più vicino, non inventare passaggi intermedi.
+
+Le misure interne dei componenti restano quelle del componente e non servono a impaginare: `space-14`, `space-18`, `space-26`, `space-42` e `space-51` di bottoni e polaroid, i 35px (25px su mobile) del box dei requisiti, i 26px e 20px in fondo alle card del catalogo (compensazioni ottiche).
+
+Breakpoint come Elementor: **desktop** oltre 1024px, **tablet** da 768 a 1024px, **mobile** fino a 767px. Come per la tipografia, tablet e desktop condividono gli stessi valori; su mobile si accorciano gli spazi grandi, quelli dentro il testo restano uguali.
+
+| Token | Desktop | Tablet | Mobile | Uso |
+|---|---|---|---|---|
+| `space-sezione` | 96 | 96 | 80 | Padding sopra e sotto di ogni sezione. Anche tra due blocchi con titolo proprio nella stessa sezione (tra i giorni del programma, tra requisiti e FAQ). |
+| `space-sezione-raccordo` | 64 | 64 | 48 | Padding sopra di una sezione con lo stesso fondo della precedente, se si apre con occhiello o titolo. |
+| `space-sezione-ampia` | 120 | 120 | 80 | Sopra il contenuto del footer su foto. |
+| `space-intro` | 64 | 64 | 48 | Dall'intestazione della sezione (occhiello, titolo, testo) al contenuto: griglia, elenco, galleria, box. |
+| `space-colonne` | 48 | 48 | 40 | Gap delle griglie di contenuto, tra colonne e tra righe impilate. |
+| `space-stacco` | 32 | 32 | 32 | Testo → CTA; tra due gruppi dello stesso testo (date → prezzo → inclusi); sopra la griglia del catalogo; gap tra le card del catalogo. |
+| `space-titolo` | 24 | 24 | 24 | Titolo (H1-H4) → testo. |
+| `space-paragrafo` | 20 | 20 | 20 | Tra due paragrafi. |
+| `space-occhiello` | 16 | 16 | 16 | Occhiello o etichetta numerata → titolo; tra due CTA affiancate o in colonna. |
+| `space-elenco` | 10 | 10 | 10 | Tra le voci di un elenco breve (inclusi dell'offerta) e tra icona e testo. |
+
+**Tra le sezioni**
+- Lo spazio di una sezione sta nel suo padding, mai in un margine esterno: un margine mostra il fondo della pagina e raddoppia lo spazio. L'ultimo elemento di una sezione non ha margine sotto e nessun contenitore interno aggiunge padding proprio (niente 10px in più sopra l'occhiello).
+- **Fondi diversi:** ogni sezione tiene il suo `space-sezione`, quindi tra i contenuti ci sono 192px (160px su mobile).
+- **Stesso fondo:** se la seconda sezione si apre con occhiello o titolo, sopra ha `space-sezione-raccordo` (in tutto 160px, 128px su mobile); se si apre con una card o una foto tiene il padding pieno.
+- **Apertura e finale su foto:** l'altezza la decide la foto (vedi BarraHero, in fondo all'apertura): il padding verticale non segue la scala, dentro valgono le regole del testo. Il footer su foto ha `space-sezione-ampia` sopra e 40px sotto; 96px sotto dove c'è il pulsante WhatsApp fisso (tablet e mobile delle pagine itinerario: 16px + 56px del pulsante + 24px), così la riga societaria non finisce sotto il pulsante.
+- La sezione prima del footer chiude con il suo `space-sezione`, come le altre.
+
+**Dentro la sezione**
+- Occhiello → titolo `space-occhiello` (16), titolo → testo `space-titolo` (24), tra paragrafi `space-paragrafo` (20), testo → CTA `space-stacco` (32). Le stesse misure valgono per i titoletti delle voci (etichetta numerata → H4 → testo).
+- Dall'intestazione al contenuto `space-intro`. Tra due blocchi con titolo proprio `space-sezione`; se c'è una linea divisoria sta a metà (48px per lato, 40px su mobile).
+- Griglie di contenuto (testo e foto, voci in colonna): `space-colonne` tra colonne e tra righe. Card del catalogo: 32px. Dentro card e box valgono le misure del componente (CardCatalogo, ListaRequisiti, PolaroidCard).
+- Fascia dei dati: 24px sopra e sotto, ogni dato 12px sopra e sotto; in 2 × 2 (tablet e mobile) 16px tra le righe e tra le colonne (vedi BarraDati).
+
+**Margini laterali (griglia)**
+- L'intestazione sta in una fascia di 1200px, centrata, con 24px ai lati, in ogni pagina (vedi Header).
+- Contenuto del catalogo: largo al massimo 1200px con 40px ai lati (testo a 160px dal bordo a 1440, 40px a 1024), 24px fino a 900px, 20px fino a 420px.
+- Sezioni di home e itinerari: `max(7vw, calc(50% − 580px))` ai lati (140px a 1440, 72px a 1024), 24px fino a 900px, 20px fino a 420px; l'apertura segue il logo dell'intestazione (144px a 1440).
+- I passaggi a 900px e 420px dei margini laterali (classe globale `wl-sezione`) non coincidono con i breakpoint di Elementor: sono una scelta della griglia già approvata e restano così finché non si decide di allinearli.
+
+- **Sul sito (WordPress + Elementor):** i ruoli sono variabili globali di Elementor con lo stesso nome (`space-sezione`, `space-sezione-mobile`, `space-sezione-raccordo`, `space-intro`, `space-colonne`, `space-stacco`, `space-titolo`, `space-paragrafo`, `space-occhiello` e le varianti `-mobile`), in Impostazioni del sito › Variabili. Il blocco «Scala degli spazi» del Codice personalizzato condiviso dice quale elemento usa quale variabile per desktop, tablet e mobile. Per cambiare uno spazio su tutto il sito si cambia la variabile; un elemento nuovo va aggiunto al blocco (o, nei template, usa direttamente la variabile nello stile).
 
 ## Adesivo
 

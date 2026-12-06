@@ -21,7 +21,7 @@ I bottoni delle pagine del sito (apertura, «Prima di partire», offerta), fuori
 - **Principale:** sfondo `button-bg` (`gold`), testo `button-text` bianco (2.3:1, valore mantenuto); hover e focus `button-hover-bg` (`gold-deep`), transizione dello sfondo 0.2s.
 - **A contorno** (solo su sezioni scure o sulla foto dell'apertura, accanto alla principale): sfondo trasparente, bordo 1px `button-outline-border` (`gold`), testo `button-outline-text` (`gold`); padding 17px × 41px per compensare il bordo, così è alta 50px come la principale. Hover e focus: diventa uguale alla principale in hover, cioè fondo e bordo `button-outline-hover-bg` (`gold-deep`) con testo `button-outline-hover-text` (`white`); transizione di sfondo, bordo e colore 0.2s. Così le due CTA dell'apertura, attive, sono identiche.
 - **Disabilitata** (posti esauriti): sfondo `button-disabled-bg`, testo bianco, etichetta «Sold out», nessun hover.
-- Una sola CTA piena per schermata; nell'apertura si affiancano la principale e quella a contorno, con 17px di distanza. Su mobile vanno in colonna, a 19px di distanza, e hanno **la stessa larghezza**: entrambe a tutta la larghezza del contenuto, allineate ai margini del testo.
+- Una sola CTA piena per schermata; nell'apertura si affiancano la principale e quella a contorno, a `space-occhiello` (16px). Su mobile vanno in colonna, sempre a 16px, e hanno **la stessa larghezza**: entrambe a tutta la larghezza del contenuto, allineate ai margini del testo.
 
 ### CTA con icona WhatsApp
 
