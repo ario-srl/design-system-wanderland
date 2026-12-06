@@ -52,6 +52,17 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - La spaziatura documentata è quella dei componenti noti: `space-10` nei campi, `space-12` tra bottoni, `space-14` e `space-26` nelle cornici e nei bottoni, `space-18` sui bottoni stretti. Non esiste una scala generale: non inventare passaggi intermedi.
 - Le foto hanno una leggera correzione: saturazione 0.95, contrasto 1.02.
 
+## Adesivo
+
+L'adesivo è l'etichetta inclinata che segnala un fatto di una card di sezione, per esempio «Sold out in 3 giorni!» sulla card di un weekend in home. È un pezzo di voce, non un componente del catalogo: si usa al massimo uno per sezione, e non sostituisce le chip di stato (vedi CardCatalogo e `chip-linea`).
+
+- **Dove:** angolo in alto a sinistra di una card grande su foto, a cavallo del bordo (circa -22px in alto e -26px a sinistra; -20px e -8px su mobile), sopra il resto della card.
+- **Colori, solo token:** fondo `navy`; bordo 1px `sand` (`field-border`); prima riga («Sold out») in `sand-96`, il colore dei titoli sulle sezioni scure; seconda riga («in 3 giorni!») in `gold`, come le etichette brevi su `navy` (vedi `etichetta-numerata`). Niente bianco puro e niente trasparenze del bordo. Contrasto sul fondo: 8.9:1 la prima riga, 7.0:1 la seconda.
+- **Forma e ombra:** `radius` di 12px, ombra `shadow-photo`; rotazione di -8° con origine in alto a sinistra: la rotazione fa parte dell'effetto adesivo e si mantiene su tutti i dispositivi.
+- **Testo:** DM Sans, sempre in maiuscolo via CSS. Prima riga Bold 16px (13px su mobile) con tracking 2px; seconda riga Medium 12px (10px su mobile) con tracking 2px. Le due righe sono allineate a sinistra, sulla stessa linea di partenza, e hanno quasi la stessa larghezza: non si centrano.
+- **Emoji ammessa:** l'adesivo può avere una emoji a sinistra del testo (26px, 20px su mobile), centrata in verticale sulle due righe, a 10px di distanza. Nell'adesivo l'emoji è ammessa e non si toglie né si cambia; fuori dall'adesivo il DS non la prevede.
+- **Occhiello della card:** l'occhiello di una card su foto resta `eyebrow`, quindi `gold`, anche quando sta sotto un adesivo.
+
 ## Movimento
 
 - Effetto di lettura allo scroll: le parole passano da `read-off` a `read-on` (sezioni chiare) con una transizione colore di 200ms lineare.
