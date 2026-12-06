@@ -145,9 +145,9 @@
   ],
   "lastChange": {
     "by": "Andrea",
-    "at": "2026-12-02T23:00:00Z",
+    "at": "2026-12-06T18:00:00Z",
     "via": "Claude (Claude Code)",
-    "note": "Focus da tastiera: su CTA, intestazione e menu uguale all'hover, senza contorno (anti-pattern)"
+    "note": "Focus: mai contorno sui controlli, uguale all'hover. CTA a contorno in hover come la principale. Menu mobile e barra senza foto in vetro chiaro"
   },
   "layout": "files",
   "libraries": [],

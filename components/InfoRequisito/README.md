@@ -4,7 +4,7 @@ Bottone (i) accanto al nome di una voce della lista dei requisiti (ListaRequisit
 
 ### Bottone
 - Icona `assets/Icons/icona-info.svg`, 22px, colore `navy`, in un'area cliccabile di 26 × 26px, a 8px dal nome. Senza sfondo.
-- Focus da tastiera: contorno 2px `gold` a 2px, come le domande delle FAQ.
+- Hover e focus da tastiera: l'icona diventa `gold-deep`, transizione 0.2s `ease`. Nessun contorno.
 - `aria-label` «Cosa significa: <nome della voce>».
 
 ### Pannello
