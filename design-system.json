@@ -145,9 +145,9 @@
   ],
   "lastChange": {
     "by": "Andrea",
-    "at": "2026-12-06T20:30:00Z",
+    "at": "2026-12-07T11:30:00Z",
     "via": "Claude (Claude Code)",
-    "note": "etichetta-numerata: gold su sezioni navy e scure, navy su sezioni chiare"
+    "note": "Tipografia: titoli e paragrafi senza parola sola sull'ultima riga (text-wrap-style)"
   },
   "layout": "files",
   "libraries": [],
