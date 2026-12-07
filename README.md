@@ -20,6 +20,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - I campi del form sono un bordino `field-border` di 1px su `field-bg` trasparente (19%; il select 12%, `field-select-bg`), con `radius-field`. Radio e checkbox usano `field-check` (#D2C8BB), mai blu.
 - Oro (`gold`, `gold-glow`, `gold-light`, `gold-deep`) e salvia (`sage`) servono ad azioni, alla parola evidenziata e (solo `gold`) agli eyebrow, mai come sfondo di sezione.
 - La scala della difficoltà (`difficolta-1` … `difficolta-5`, dal verde all'arancio del logo) è solo grafica: colora le barre del livello nel catalogo, mai testo o sfondi di sezione. Il livello è sempre scritto accanto.
+- Seconda eccezione, creativa: `data-pellicola` (#FF8A1F), solo per la data impressa sulle foto del team (vedi «Foto del team: stampe anni '90»).
 - Unica eccezione alla palette: `whatsapp-green` (#25D366), solo come sfondo del pulsante WhatsApp fisso su mobile e tablet (componente WhatsAppFisso).
 - I colori del logo (`forest`, `ember`, `stone`) sono decorativi. `forest` si usa solo su sezioni chiare; `ember` e `stone` non vanno usati per testo piccolo.
 - Gli errori dei campi usano due varianti di `ember`: `ember-light` sulle sezioni scure ed `ember-deep` su quelle chiare (vedi FormField, «Stato d'errore»). Non si usano per altro.
@@ -40,7 +41,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - Su mobile usa `h1-mobile`, `h2-mobile`, `h2-offerta-mobile` e `h3-mobile`. Tablet, laptop e desktop condividono gli stessi valori; H4-H6, body e caption sono uguali ovunque.
 - Per la parola evidenziata in corsivo usa Feature Display Regular Italic (file nel sistema).
 - Titoli e paragrafi non lasciano una parola sola sull'ultima riga: H1-H4 e occhielli (`eyebrow`) usano `text-wrap-style: balance`, i titoli con a capo forzato (`<br>`) e i paragrafi `text-wrap-style: pretty`. Si usano le proprietà estese `text-wrap-style`, non lo shorthand `text-wrap`, che azzererebbe il `nowrap` degli elementi che devono restare su una riga. Dove il browser non le supporta il testo va a capo normalmente. `balance` agisce fino a 6 righe e solo prima di un a capo forzato: nei titoli più lunghi l'ultima riga va curata nel testo.
-- I font del sistema sono **solo due: DM Sans e Feature Display**. Non usare altri caratteri (per esempio Inter o Roboto), nemmeno per i titoli piccoli.
+- I font del sistema sono **solo due: DM Sans e Feature Display**. Non usare altri caratteri (per esempio Inter o Roboto), nemmeno per i titoli piccoli. Unica eccezione: la data impressa sulle foto del team usa DSEG7 Classic Italic (a sette segmenti, licenza SIL OFL, file `fonts/DSEG7Classic-Italic.woff2`), solo per quelle cifre.
 - DM Sans è un Google Font: caricalo dal CSS di Google Fonts nelle pagine che consumano il sistema (DM Sans 300, 400, 500, 600, 700, 900; il 900 serve all'etichetta delle CTA di pagina). Feature Display è un font con licenza: i file sono in `fonts/` e vanno caricati con `@font-face` come descritto in `tokens.json`.
 
 ## Forme, spazio e ombre
@@ -115,6 +116,17 @@ L'adesivo è l'etichetta inclinata che segnala un fatto di una card di sezione, 
 - **Focus da tastiera: mai un contorno sui controlli.** Bottoni, CTA, logo, voci del menu e del sottomenu, filtri, interruttori («Vedi per», «Mostra come», «Solo con posti disponibili»), frecce, bottoni (i), chiusure e domande delle FAQ non hanno contorno (`outline`) né ombra di focus: un contorno su un controllo è un anti-pattern. Al focus ogni controllo ha lo stesso aspetto del suo hover, quindi ogni controllo deve avere un hover visibile. Il contorno resta solo sui link dentro il testo (per esempio un numero di telefono): 2px `navy` (`focus-light`) a 2px sulle sezioni chiare, 2px `sand` a 4px sulle sezioni scure.
 - **Bersagli:** ogni controllo ha un'area cliccabile di almeno 44 × 44px. Dove la grafica è più piccola (bottoni (i), voci dei selettori) l'area si allarga con uno pseudo-elemento trasparente centrato, senza cambiare l'aspetto; le aree di controlli affiancati non si sovrappongono (le voci affiancate si allargano solo in verticale).
 - Rispetta sempre `prefers-reduced-motion`: niente animazioni, gradiente fermo, galleria ferma e scorrimento della pagina senza animazione.
+
+## Foto del team: stampe anni '90
+
+Le foto dei fondatori («Chi c'è dietro» della home) sono presentate come le stampe di un rullino portato al negozio Kodak negli anni '90. L'effetto è solo CSS: le foto originali non si toccano e non si caricano immagini nuove. È una scelta creativa e vale solo per la pila del team: le altre foto restano con la leggera correzione standard (saturazione 0.95, contrasto 1.02) e la PolaroidCard resta quella delle tre linee.
+
+- **Cornice:** stampa 10 × 15 lucida con bordo bianco sottile, non una polaroid. Rapporto 2 / 3, bordo bianco di `space-10` (10px, circa 3 mm) uguale sui quattro lati, senza lato inferiore più alto, bordo 1px `polaroid-border`, raggio `radius-field` (4px), ombre `shadow-polaroid` (a riposo) e `shadow-polaroid-active` (foto in cima), riflesso lucido diagonale al 16%. La polaroid dalla base alta è una foto istantanea: il rullino in negozio dava stampe con il bordo uguale su tutti i lati.
+- **Colore:** caldo e un po' slavato. Neri sollevati (strato `#33261C` in `lighten`), alte luci morbide e dominante calda (`soft-light` ambra al 30%), sepia .24, saturazione 1.1, contrasto .9. Grana fine da pellicola (opacità .45), vignettatura appena accennata (20%) e un leggero light leak arancio in alto a sinistra (28%).
+- **Data impressa:** `data-pellicola` (#FF8A1F), DSEG7 Classic Italic 22px, tracking 1px, bagliore `0 0 6px rgba(255,120,20,.85)`, in basso a destra, nel formato italiano `GG MM 'AA` (per esempio `12 08 '23`). Una data diversa per foto, recente e coerente con un gruppo che viaggia insieme (oggi dal 2023 al 2026). Le date sono decorative: non cambiano i testi del sito.
+- **Altri elementi della sezione:** fondo `cream`; «Trascina le foto» in `caption` `slate` (8.4:1); contatore `etichetta-numerata` in `navy`; nome in stile `h2-offerta` (55px, 42px su mobile, Medium 500: il nome è il titolo più grande della sezione, quindi peso più leggero); frecce con `icona-freccia-sinistra` e `icona-freccia-destra` in bottoni tondi da 44px (come il bottone tondo di chiusura: fondo `white`, bordo 1px `list-divider`, hover e focus bordo `navy`, nessun contorno).
+- **Hover e focus:** su desktop (`hover: hover` e puntatore preciso), con il mouse sulla pila o con il focus da tastiera, la foto in cima si alza di 10px in 0,35 s (proprietà `translate`, indipendente dal trascinamento) e l'ombra si allarga. La pila non ha contorno al focus. Su telefono e tablet non si muove.
+- Con `prefers-reduced-motion` nessuna animazione aggiunta: la foto in cima non si alza e la pila resta ferma come le altre.
 
 ## Logo e favicon
 
