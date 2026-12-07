@@ -3,7 +3,7 @@ Bottone (i) accanto al nome di una voce della lista dei requisiti (ListaRequisit
 **Cosa fornisce chi lo usa:** titolo del pannello, uno o tre paragrafi brevi, da zero a due foto con didascalia (con i crediti nel footer della pagina).
 
 ### Bottone
-- Icona `assets/Icons/icona-info.svg`, 22px, colore `navy`, in un'area cliccabile di 26 × 26px, a 8px dal nome. Senza sfondo.
+- Icona `assets/Icons/icona-info.svg`, 22px, colore `navy`, in un bottone di 26 × 26px, a 8px dal nome. Senza sfondo. L'area cliccabile è di 44 × 44px, centrata sul bottone: uno pseudo-elemento trasparente di 9px per lato, che non occupa spazio e non ha sfondo né contorno, quindi l'aspetto non cambia. L'hover vale anche nei 9px intorno.
 - Hover e focus da tastiera: l'icona diventa `gold-deep`, transizione 0.2s `ease`. Nessun contorno.
 - `aria-label` «Cosa significa: <nome della voce>».
 

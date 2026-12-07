@@ -113,6 +113,7 @@ L'adesivo è l'etichetta inclinata che segnala un fatto di una card di sezione, 
 - La galleria fotografica scorre in continuo, lineare, con un passaggio ogni 9s (vedi componente **Galleria**).
 - Transizioni di interfaccia, sempre con curva `ease`: colore dei link di navigazione 0.2s; sfondo (e colore) dei bottoni 0.2s; voci delle FAQ 0.3s per sfondo, bordo e ombra, 0.4s per lo spostamento.
 - **Focus da tastiera: mai un contorno sui controlli.** Bottoni, CTA, logo, voci del menu e del sottomenu, filtri, interruttori («Vedi per», «Mostra come», «Solo con posti disponibili»), frecce, bottoni (i), chiusure e domande delle FAQ non hanno contorno (`outline`) né ombra di focus: un contorno su un controllo è un anti-pattern. Al focus ogni controllo ha lo stesso aspetto del suo hover, quindi ogni controllo deve avere un hover visibile. Il contorno resta solo sui link dentro il testo (per esempio un numero di telefono): 2px `navy` (`focus-light`) a 2px sulle sezioni chiare, 2px `sand` a 4px sulle sezioni scure.
+- **Bersagli:** ogni controllo ha un'area cliccabile di almeno 44 × 44px. Dove la grafica è più piccola (bottoni (i), voci dei selettori) l'area si allarga con uno pseudo-elemento trasparente centrato, senza cambiare l'aspetto; le aree di controlli affiancati non si sovrappongono (le voci affiancate si allargano solo in verticale).
 - Rispetta sempre `prefers-reduced-motion`: niente animazioni, gradiente fermo, galleria ferma e scorrimento della pagina senza animazione.
 
 ## Logo e favicon
