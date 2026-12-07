@@ -38,6 +38,8 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - Il valore sotto `etichetta-dato` usa `valore-dato`: DM Sans Semi Bold 18px, la misura del `body` con il peso del Semi Bold, colore `text-heading`.
 - Il corpo del testo è DM Sans Regular 18px (`body`); le caption sono DM Sans Light 14px (`caption`). I crediti delle foto in fondo alla pagina usano `crediti-foto` (DM Sans Light 12px, `sand`).
 - Niente grassetto nel testo: nei paragrafi non usare `<strong>`, `<b>` o pesi Bold/Black per evidenziare parole o frasi. Le eccezioni sono il nome della linea (Wanderland **Weekends**), anche nelle caption delle polaroid, e il titoletto in grassetto all'inizio di una voce di elenco che fa da titolo della voce (per esempio «**Per chi vuole iniziare:**» nella sezione «Per chi è pensato» della home). Niente corsivo nel testo: il corsivo è solo per la parola evidenziata dei titoli (GradientWord). Una frase di chiusura che deve spiccare usa il colore `text-heading` con DM Sans Semi Bold 600 18px, come `valore-dato`.
+- **Periodo chiave:** quando nel sito bisogna spiegare qualcosa con un periodo più lungo dei classici titoli e sottotitoli, e quel testo ha un ruolo importante nella pagina, si usa lo stile `periodo-chiave`: DM Sans Medium 500, 32px, interlinea 40px, tracking -0.5px, colore `read-on`, uguale su tutti i dispositivi, **sempre con l'effetto di lettura allo scroll** (vedi Movimento). Non è un titolo di sezione: non segue la regola degli H2 e non si accorcia per farlo stare in poche righe. Esempi: in home «Progettiamo itinerari, viaggi, workshop…» (sotto «Cos'è Wanderland») e «Non ci importa per quanti chilometri hai viaggiato…». Sul sito si attiva con l'attributo `data-wl-readline`.
+- **Titoli grandi della home:** la frase del panorama («Ci sono sterrati che ricordi…») e il titolo della chiusura usano le misure e il peso di `h1` (Feature Display Regular 400, 55px, 42px su mobile, interlinea 1.2), anche se sono H2: sono frasi a tutta larghezza, non titoli di sezione. Lo stesso vale per il titolo della **CardWeekend**. Gli altri H2 di sezione restano `h2`.
 - Su mobile usa `h1-mobile`, `h2-mobile`, `h2-offerta-mobile` e `h3-mobile`. Tablet, laptop e desktop condividono gli stessi valori; H4-H6, body e caption sono uguali ovunque.
 - Per la parola evidenziata in corsivo usa Feature Display Regular Italic (file nel sistema).
 - Titoli e paragrafi non lasciano una parola sola sull'ultima riga: H1-H4 e occhielli (`eyebrow`) usano `text-wrap-style: balance`, i titoli con a capo forzato (`<br>`) e i paragrafi `text-wrap-style: pretty`. Si usano le proprietà estese `text-wrap-style`, non lo shorthand `text-wrap`, che azzererebbe il `nowrap` degli elementi che devono restare su una riga. Dove il browser non le supporta il testo va a capo normalmente. `balance` agisce fino a 6 righe e solo prima di un a capo forzato: nei titoli più lunghi l'ultima riga va curata nel testo.
@@ -108,7 +110,7 @@ L'adesivo è l'etichetta inclinata che segnala un fatto di una card di sezione, 
 
 ## Movimento
 
-- Effetto di lettura allo scroll: le parole passano da `read-off` a `read-on` (sezioni chiare) con una transizione colore di 200ms lineare.
+- Effetto di lettura allo scroll: le parole passano da `read-off` a `read-on` (sezioni chiare) con una transizione colore di 200ms lineare. Si usa solo con lo stile `periodo-chiave`: le parole si accendono una alla volta mentre il testo sale dall'85% al 70% dell'altezza dello schermo; il testo intero resta leggibile ai lettori di schermo (`aria-label`).
 - La parola evidenziata fluttua con un gradiente tra `gold-glow`, `gold-light`, `gold-deep` e `sage` in un ciclo di 5.2s.
 - Le card a ventaglio si muovono con 420ms e curva `cubic-bezier(.2,.8,.2,1)`; con la stessa durata e la stessa curva si spostano i dati della fascia dei dati quando si attacca in alto (vedi BarraDati).
 - La galleria fotografica scorre in continuo, lineare, con un passaggio ogni 9s (vedi componente **Galleria**).
@@ -191,6 +193,7 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 - **CardCatalogo**: card di un itinerario nel catalogo di una linea, riga e calendario mensile della vista «Partenze», con la scala della difficoltà e l'avviso «Avvisami» per i weekend esauriti.
 - **FiltriCatalogo**: apertura del catalogo (percorso, titolo, foto), filtri a pillola, conteggio, selettore «Itinerari» / «Partenze» e, nella vista «Partenze», «Lista» / «Calendario».
 - **Header**: intestazione con logo e voci; su desktop resta attaccata in alto e, scorrendo, passa dalla versione trasparente sulla foto all'effetto vetro chiaro con logo a colori; la voce attiva cambia solo colore; su tablet e mobile, scorrendo verso l'alto, ricompare compatta in vetro chiaro e si nasconde scorrendo verso il basso.
+- **CardWeekend**: card a tutta larghezza della home che presenta un weekend in evidenza, con foto, velo, adesivo facoltativo, occhiello, titolo, testo e CTA.
 - **MenuEsperienze**: voce «Esperienze» dell'intestazione con il sottomenu in vetro chiaro delle tre linee, che scende all'apertura, e le stesse chip di stato della home.
 
 ## Icone
