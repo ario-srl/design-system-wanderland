@@ -4,7 +4,7 @@ La card di un itinerario nel catalogo di una linea (per esempio `/weekends/`), c
 
 ## Card (vista «Itinerari»)
 
-- **Griglia:** colonne di almeno 360px che riempiono la riga (`repeat(auto-fill, minmax(min(100%, 360px), 1fr))`), 32px tra le card, 36px sopra la griglia.
+- **Griglia:** colonne di almeno 360px che riempiono la riga (`repeat(auto-fill, minmax(min(100%, 360px), 1fr))`), 32px tra le card, 32px sopra la griglia (`space-stacco`).
 - **Contenitore:** sfondo `card-bg`, bordo 1px `card-border`, raggio `radius-box` (25px), contenuto tagliato al raggio. Le card di una riga hanno la stessa altezza: il blocco del prezzo si appoggia sempre in fondo.
 - **Foto:** in alto, a tutta larghezza, formato 16:10 ritagliata al centro, fondo `navy` mentre si carica, correzione standard (saturazione 0.95, contrasto 1.02). È un link alla pagina itinerario.
   - In alto a sinistra (16px dai bordi) la chip di stato: fondo `chip-stato-bg`, testo `etichetta-dato` `navy`, padding 7px × 12px, `radius-pill`. Testo «Posti disponibili» o «Sold out».
@@ -19,7 +19,7 @@ La card di un itinerario nel catalogo di una linea (per esempio `/weekends/`), c
 
 ## Riga (vista «Partenze»)
 
-Un elenco a 20px tra le righe, 36px sopra. Ogni riga: sfondo `card-bg`, bordo 1px `card-border`, raggio `radius-box`, padding 24px × 28px.
+Un elenco a 20px tra le righe, 20px sotto «Mostra come» (vedi FiltriCatalogo). Ogni riga: sfondo `card-bg`, bordo 1px `card-border`, raggio `radius-box`, padding 24px × 28px.
 
 - **Desktop (oltre 1024px):** tre colonne, 230px · resto · 380px, 40px tra le colonne.
   1. «Prossima partenza» (`etichetta-dato` con `icona-calendario`), la data in `valore-dato` e, 14px sotto, lo stato: pallino 8px (`stato-disponibile` o `stato-esaurito`) a 8px dal testo in `dato-giorno` («Posti liberi», «Sold out»).

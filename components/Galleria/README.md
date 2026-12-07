@@ -7,7 +7,7 @@ Galleria fotografica in prospettiva (effetto coverflow) che scorre in continuo, 
 - Slide centrate, larghezza automatica (`slidesPerView: 'auto'`), circa 300 × 300px, distanza 20px, a ciclo continuo (`loop`).
 - Scorrimento automatico continuo: un passaggio ogni 9s (`speed` 9000) senza pause (`delay` 0), curva lineare. Si mette in pausa quando la galleria esce dalla vista e si ferma del tutto dopo che l'utente la trascina.
 - Le slide hanno angoli `radius-slide` (12px) e fondo `gallery-slide-bg` mentre la foto si carica; le foto coprono tutta la slide.
-- Spazio verticale del contenitore: 115px sopra e 79px sotto (95px sopra su mobile).
+- Spazio verticale del contenitore: `space-intro` sopra, dall'intestazione della sezione (64px, 48px su mobile); nessuno spazio proprio sotto: lo dà il padding della sezione (`space-sezione`). Prima erano 115px sopra e 79px sotto, che si sommavano al padding della sezione.
 - Si trascina con il mouse o con il dito: il cursore è una mano aperta, chiusa mentre trascini.
 - Accessibilità: il contenitore è una regione con `aria-roledescription="carosello"` e `aria-label="Foto del viaggio"`.
 - Con `prefers-reduced-motion` la galleria non scorre da sola.

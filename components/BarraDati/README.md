@@ -3,7 +3,8 @@ La fascia dei dati sotto la foto di apertura delle pagine itinerario. Mostra Esp
 **Cosa fornisce chi lo usa:** i quattro valori e il link WhatsApp con il messaggio già scritto.
 
 - **Ordine:** Esperienza, Durata, Distanza, Prezzo. Esperienza viene prima perché risponde alla prima domanda di chi non ha mai fatto fuoristrada.
-- **Stili:** sfondo `band-soft`; etichette in `etichetta-dato`, valori in `valore-dato`, colore `text-heading`.
+- **Stili:** sfondo `band-soft`; etichette in `etichetta-dato`, valori in `valore-dato`, a 8px, colore `text-heading`.
+- **Spazi:** 24px sopra e sotto la fascia (`space-24`). Su tablet e mobile i dati vanno in 2 × 2, con 16px tra le righe e tra le colonne: il valore resta vicino alla sua etichetta (8px) e lontano dalla riga sotto (12 + 16 + 12 = 40px).
 - **Al suo posto** (sotto la foto di apertura) la fascia mostra solo i dati, senza CTA.
 - **Attaccata in alto (solo desktop, oltre 1024px):** quando il bordo superiore della fascia arriva in cima allo schermo, la fascia resta fissa in alto, con sfondo a effetto vetro (`band-soft-vetro`: `band-soft` al 72% con `backdrop-filter: saturate(180%) blur(20px)`; senza supporto alla sfocatura, `band-soft` pieno) e una linea di 1px `section-divider` sotto, e compare la CTA principale con icona WhatsApp (vedi Button, «CTA con icona WhatsApp») con l'etichetta «Richiedi informazioni». Il contenuto sotto non si sposta.
 - **Desktop (oltre 1024px):** i quattro dati sempre visibili, ciascuno largo quanto il suo testo, a 32px l'uno dall'altro, e la CTA a destra, a 32px dall'ultimo dato. Ogni dato ha 12px sopra e 12px sotto, così il blocco etichetta + valore ha lo stesso centro verticale della CTA. Quando lo spazio non basta (con i dati di Oltre le creste, sotto circa 1120px), i valori vanno a capo su due righe e la fascia si alza; la CTA non si sovrappone mai ai dati. Solo se un valore richiedesse più di due righe restano Esperienza e Prezzo.
