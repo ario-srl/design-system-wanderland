@@ -37,6 +37,16 @@ Icone dei dati del catalogo (componente **CardCatalogo**):
 | `icona-pasti.svg` | Pasti inclusi (forchetta e coltello) |
 | `icona-lista.svg` | Lista (tre righe con un punto): voce «Lista» di «Mostra come» nella vista «Partenze» (FiltriCatalogo), mostrata a 16px |
 
+Icone dei dati dell'evento nelle pagine itinerario (apertura e offerta):
+
+| File | Voce |
+|---|---|
+| `icona-luogo.svg` | Luogo (pin di posizione): partenza e arrivo («Petrella Salto → Pereto») sotto il testo dell'apertura e nella riga «Dove» dell'offerta |
+| `icona-prezzo.svg` | Prezzo (cartellino): prezzo per pilota e veicolo sotto il testo dell'apertura |
+| `icona-video.svg` | Video (schermo con il tasto play): CTA a contorno «Guarda cosa ti aspetta» che apre il video, mostrata a 18px nel colore del testo del bottone |
+
+Nell'apertura le icone dei dati sono in `sand-96` sulla foto; nell'offerta in `navy`. Data e luogo usano `icona-calendario` e `icona-luogo`, non `icona-distanza`: qui dicono dove si va, non quanta strada si fa.
+
 Icona di marca (eccezione alla regola delle icone di linea):
 
 | File | Voce |
