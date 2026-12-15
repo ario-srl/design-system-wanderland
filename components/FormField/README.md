@@ -34,9 +34,9 @@ Vale per entrambi i campi, su sezione scura e su sezione chiara. I messaggi del 
 
 ## Consensi: privacy e termini
 
-Vale per ogni modulo in cui il consenso è una domanda con il suo titolo, sul sito e nei form Tally.
+Vale per ogni modulo con una casella di consenso, sul sito e nei form Tally.
 
-- **Titolo:** breve e senza link: «Privacy», «Termini e Condizioni».
-- **Link:** nella descrizione sotto il titolo, in testo corrente, mai nel titolo e mai nell'etichetta della casella. Il link sta solo sul nome del documento: «Puoi leggere l'Informativa Privacy sul nostro sito.». Si apre in una nuova scheda, così chi compila non perde il modulo.
-- **Casella:** sotto la descrizione, con la dichiarazione in prima persona: «Dichiaro di aver letto l'Informativa Privacy…», «Ho letto e accetto i Termini e Condizioni…».
-- **Perché:** un link nel titolo lo mostra grande come un titolo e appesantisce il modulo; nella descrizione resta leggibile e al suo posto.
+- **Casella:** dichiarazione in prima persona, con il nome del documento come link dentro il testo della casella: «Dichiaro di aver letto l'[Informativa Privacy] relativa al trattamento dei miei dati personali.», «Ho letto e accetto i [Termini e Condizioni]…». Il link sta solo sul nome del documento, sottolineato e nel colore del testo, e si apre in una nuova scheda, così chi compila non perde il modulo.
+- **Se il link nella casella non si può mettere** (per esempio in Tally): la casella resta senza link e il link va nella descrizione sopra la casella, in testo corrente: «Puoi leggere l'Informativa Privacy sul nostro sito.». Quando il link nella casella è possibile, ha sempre la precedenza.
+- **Titolo**, quando il consenso è una domanda con il suo titolo: breve e senza link: «Privacy», «Termini e Condizioni».
+- **Perché:** chi spunta la casella dichiara di aver letto il documento, quindi il link sta dove si fa la dichiarazione. Un link nel titolo lo mostrerebbe grande come un titolo e appesantirebbe il modulo.
