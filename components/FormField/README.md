@@ -32,3 +32,11 @@ Vale per entrambi i campi, su sezione scura e su sezione chiara. I messaggi del 
 - **Contrasto:** `field-error` 8.5:1 su `umber`, 7.7:1 su `navy`; `field-light-error` 6.6:1 su `white`. Sopra una foto scurita vale `field-error`.
 - **Movimento:** nessuna animazione, nessuno scuotimento del campo.
 
+## Consensi: privacy e termini
+
+Vale per ogni modulo in cui il consenso è una domanda con il suo titolo, sul sito e nei form Tally.
+
+- **Titolo:** breve e senza link: «Privacy», «Termini e Condizioni».
+- **Link:** nella descrizione sotto il titolo, in testo corrente, mai nel titolo e mai nell'etichetta della casella. Il link sta solo sul nome del documento: «Puoi leggere l'Informativa Privacy sul nostro sito.». Si apre in una nuova scheda, così chi compila non perde il modulo.
+- **Casella:** sotto la descrizione, con la dichiarazione in prima persona: «Dichiaro di aver letto l'Informativa Privacy…», «Ho letto e accetto i Termini e Condizioni…».
+- **Perché:** un link nel titolo lo mostra grande come un titolo e appesantisce il modulo; nella descrizione resta leggibile e al suo posto.

@@ -181,7 +181,7 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 ## Componenti
 
 - **Button**: bottone principale e secondario del form multistep, CTA di pagina (anche nelle card, con la variante di attesa «Avvisami») e bottone secondario chiaro.
-- **FormField**: campo di testo, select ed etichette radio su sezione scura; campo di testo su sezione chiara; stato d'errore con messaggio sotto il campo.
+- **FormField**: campo di testo, select ed etichette radio su sezione scura; campo di testo su sezione chiara; stato d'errore con messaggio sotto il campo; consensi a privacy e termini con il link nella descrizione sotto il titolo.
 - **PolaroidCard**: card polaroid con foto e caption "Wanderland **Linea**".
 - **GradientWord**: parola evidenziata in corsivo con gradiente nell'H1.
 - **Galleria**: carosello fotografico in prospettiva (coverflow) che scorre in continuo.
