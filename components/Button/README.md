@@ -22,6 +22,7 @@ I bottoni delle pagine del sito (apertura, «Prima di partire», offerta), fuori
 - **A contorno** (solo su sezioni scure o sulla foto dell'apertura, accanto alla principale): sfondo trasparente, bordo 1px `button-outline-border` (`gold`), testo `button-outline-text` (`gold`); padding 17px × 41px per compensare il bordo, così è alta 50px come la principale. Hover e focus: diventa uguale alla principale in hover, cioè fondo e bordo `button-outline-hover-bg` (`gold-deep`) con testo `button-outline-hover-text` (`white`); transizione di sfondo, bordo e colore 0.2s. Così le due CTA dell'apertura, attive, sono identiche.
 - **Disabilitata** (posti esauriti): sfondo `button-disabled-bg`, testo bianco, etichetta «Sold out», nessun hover.
 - Una sola CTA piena per schermata; nell'apertura si affiancano la principale e quella a contorno, a `space-occhiello` (16px). Su mobile vanno in colonna, sempre a 16px, e hanno **la stessa larghezza**: entrambe a tutta la larghezza del contenuto, allineate ai margini del testo.
+- **Niente CTA doppie con la barra attaccata (desktop):** se su desktop una barra attaccata in alto mostra già una CTA (vedi BarraDati), nel resto della pagina non si ripete un bottone con la stessa azione. Resta solo quella dell'apertura, che la barra riprende quando l'apertura esce dallo schermo. Su tablet e mobile (fino a 1024px) la barra non si attacca, quindi lì la stessa CTA si può ripetere nelle sezioni, per esempio in fondo all'offerta.
 
 ### CTA con icona WhatsApp
 
