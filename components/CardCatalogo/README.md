@@ -6,7 +6,7 @@ La card di un itinerario nel catalogo di una linea (per esempio `/weekends/`), c
 
 - **Griglia:** colonne di almeno 360px che riempiono la riga (`repeat(auto-fill, minmax(min(100%, 360px), 1fr))`), 32px tra le card, 32px sopra la griglia (`space-stacco`).
 - **Contenitore:** sfondo `card-bg`, bordo 1px `card-border`, raggio `radius-box` (25px), contenuto tagliato al raggio. Le card di una riga hanno la stessa altezza: il blocco del prezzo si appoggia sempre in fondo.
-- **Foto:** in alto, a tutta larghezza, formato 16:10 ritagliata al centro, fondo `navy` mentre si carica, correzione standard (saturazione 0.95, contrasto 1.02). È un link alla pagina itinerario.
+- **Foto:** in alto, a tutta larghezza, formato 16:10 ritagliata al centro, fondo `navy` mentre si carica, correzione standard (saturazione 0.95, contrasto 1.02). È un link alla pagina itinerario. È la stessa foto di apertura di quella pagina (vedi README › Immagini, «La copertina di un itinerario»).
   - In alto a sinistra (16px dai bordi) la chip di stato: fondo `chip-stato-bg`, testo `etichetta-dato` `navy`, padding 7px × 12px, `radius-pill`. Testo «Posti disponibili» o «Sold out».
   - In basso a sinistra (16px dai bordi) la chip della durata: fondo `chip-durata-bg`, testo `dato-giorno` in `sand-96`, padding 7px × 12px, `radius-pill`. Testo «2 giorni · 1 notte».
 - **Corpo:** padding 24px (26px sotto), blocchi a 18px l'uno dall'altro.

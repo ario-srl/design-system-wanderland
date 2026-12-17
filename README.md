@@ -169,6 +169,18 @@ I viaggi Wanderland servono a scoprire il mondo. Le immagini cercano l'intensit�
 
 **Persone e luoghi riconoscibili:** se nella foto si vedono volti riconoscibili, nomi o numeri di imbarcazioni, targhe o simili, servono liberatorie o una scelta diversa prima dell'uso commerciale.
 
+### La copertina di un itinerario
+
+Ogni itinerario ha una sola immagine di copertina, ripetuta in tre posti che devono sempre combaciare:
+
+1. la foto di apertura (hero) della pagina itinerario: è il riferimento;
+2. la foto della sua card nel catalogo della linea (per esempio `/weekends/`);
+3. l'anteprima per la condivisione (`og:image` e `twitter:image`) della pagina itinerario.
+
+- È lo stesso scatto, con la stessa correzione: cambiano solo il ritaglio e il formato richiesti da ciascun posto (hero a tutta pagina, card 16:10, anteprima 1200 × 630).
+- L'anteprima è un file JPG 1200 × 630 sotto i 300 KB: con il WebP WhatsApp non la mostra.
+- Quando cambia la foto di apertura, card e anteprima si aggiornano insieme, nella stessa pubblicazione.
+
 ## Navigazione
 
 - **Intestazione (desktop):** logo a sinistra e link a destra, distanziati di 36px, in quest'ordine: Manifesto, Come viaggiamo, Esperienze (con il sottomenu delle tre linee, vedi MenuEsperienze), Chi siamo. Sulle pagine senza foto di apertura (per esempio il catalogo) l'intestazione è sempre a vetro chiaro, su desktop attaccata in alto, su tablet e mobile in cima alla pagina. Stile `nav-link`: DM Sans Medium 16px, colore `nav-link` (`sand-96`), che diventa `white` al passaggio del mouse; nessuna sottolineatura. Da 1024px in giù i link si nascondono e compare il bottone del menu; su pagine lunghe, scorrendo verso l'alto, l'intestazione ricompare compatta in vetro chiaro (vedi Header, «Tablet e mobile»). Su desktop, nelle pagine con foto di apertura, l'intestazione resta attaccata in alto e scorrendo passa all'effetto vetro chiaro, con voci `nav-link-vetro` che diventano `nav-link-vetro-hover` (solo colore) e il sottomenu «Esperienze» in vetro chiaro (vedi Header e MenuEsperienze).
