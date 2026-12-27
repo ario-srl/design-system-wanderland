@@ -22,7 +22,8 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - La scala della difficoltà (`difficolta-1` … `difficolta-5`, dal verde all'arancio del logo) è solo grafica: colora le barre del livello nel catalogo, mai testo o sfondi di sezione. Il livello è sempre scritto accanto.
 - Seconda eccezione, creativa: `data-pellicola` (#FF8A1F), solo per la data impressa sulle foto del team (vedi «Foto del team: stampe anni '90»).
 - Unica eccezione alla palette: `whatsapp-green` (#25D366), solo come sfondo del pulsante WhatsApp fisso su mobile e tablet (componente WhatsAppFisso).
-- I colori del logo (`forest`, `ember`, `stone`) sono decorativi. `forest` si usa solo su sezioni chiare; `ember` e `stone` non vanno usati per testo piccolo.
+- Terza eccezione: il **fondo della mappa** degli articoli segue i colori delle mappe stradali più usate (strade gialle, acqua azzurra, boschi verdi), perché chi legge le riconosce subito. Vale solo per il fondo: segnaposto, nomi, popup e comandi usano colori e caratteri del sistema (vedi ZoneMappa e MappinaZona).
+- I colori del logo (`forest`, `ember`, `stone`) sono decorativi. `forest` si usa solo su sezioni chiare; `ember` e `stone` non vanno usati per testo piccolo. Unica eccezione: il numero bianco della zona su `ember` (3.7:1) negli articoli, sempre accompagnato dal nome.
 - Gli errori dei campi usano due varianti di `ember`: `ember-light` sulle sezioni scure ed `ember-deep` su quelle chiare (vedi FormField, «Stato d'errore»). Non si usano per altro.
 - Tre coppie sono sotto la soglia 4.5:1 e restano esatte: `slate-70` come testo corrente sulle sezioni chiare (3.7-4.1:1), `button-text` bianco su `button-bg` (2.3:1) e gli eyebrow `gold` sulle sezioni chiare (2.0-2.3:1). Se ti serve la leggibilità piena, usa `slate` (solido) per il corpo e `navy` sul bottone (7.0:1), e dichiaralo. Sotto soglia anche il testo `calendario-evento-text` sulle partenze esaurite del calendario (3.7:1), mantenuto dal design: lo stato è sempre scritto.
 
@@ -36,7 +37,7 @@ Wanderland è un brand di viaggi in 4x4, in italiano, con tre linee: **Wanderlan
 - Due etichette piccole, entrambe 12px, tracking 2px e sempre in maiuscolo via CSS: `etichetta-dato` (Regular, colore `text-heading`) sopra i valori della fascia dei dati, ed `etichetta-numerata` (Semi Bold) per le sequenze «01 / …» sopra un titoletto: `gold` sulle sezioni `navy` e scure, `navy` sulle sezioni chiare (in oro su fondo chiaro il contrasto scende a circa 2.2:1). Non sostituiscono l'eyebrow, che resta l'etichetta sopra i titoli H1-H4.
 - I dati sotto ogni giorno del programma («90 km», «Cena e pernotto inclusi»), con la loro icona, usano `dato-giorno`: DM Sans Medium 14px, colore `text-heading`. Non sono caption. Le diciture dei dati del giorno con icona sono formule fisse, uguali su tutte le pagine itinerario: per pasti e pernotto «Cena e pernotto inclusi» e «Pranzo tipico incluso». Le formule restano statiche nel testo: non si riformulano pagina per pagina.
 - Il valore sotto `etichetta-dato` usa `valore-dato`: DM Sans Semi Bold 18px, la misura del `body` con il peso del Semi Bold, colore `text-heading`.
-- Il corpo del testo è DM Sans Regular 18px (`body`); le caption sono DM Sans Light 14px (`caption`). I crediti delle foto in fondo alla pagina usano `crediti-foto` (DM Sans Light 12px, `sand`).
+- Il corpo del testo è DM Sans Regular 18px (`body`); le caption sono DM Sans Light 14px (`caption`). I crediti delle foto in fondo alla pagina usano `crediti-foto` (DM Sans Light 12px, `sand`). Nelle pagine articolo il corpo usa `body-articolo` (stessa misura, interlinea 1.5, `slate`) e i crediti, che stanno su sezione chiara, sono in `slate`.
 - Niente grassetto nel testo: nei paragrafi non usare `<strong>`, `<b>` o pesi Bold/Black per evidenziare parole o frasi. Le eccezioni sono il nome della linea (Wanderland **Weekends**), anche nelle caption delle polaroid, e il titoletto in grassetto all'inizio di una voce di elenco che fa da titolo della voce (per esempio «**Per chi vuole iniziare:**» nella sezione «Per chi è pensato» della home). Niente corsivo nel testo: il corsivo è solo per la parola evidenziata dei titoli (GradientWord). Una frase di chiusura che deve spiccare usa il colore `text-heading` con DM Sans Semi Bold 600 18px, come `valore-dato`.
 - **Periodo chiave:** quando nel sito bisogna spiegare qualcosa con un periodo più lungo dei classici titoli e sottotitoli, e quel testo ha un ruolo importante nella pagina, si usa lo stile `periodo-chiave`: DM Sans Medium 500, 32px, interlinea 40px, tracking -0.5px, colore `read-on`, uguale su tutti i dispositivi, **sempre con l'effetto di lettura allo scroll** (vedi Movimento). Non è un titolo di sezione: non segue la regola degli H2 e non si accorcia per farlo stare in poche righe. Esempi: in home «Progettiamo itinerari, viaggi, workshop…» (sotto «Cos'è Wanderland») e «Non ci importa per quanti chilometri hai viaggiato…». Sul sito si attiva con l'attributo `data-wl-readline`.
 - **Titoli grandi della home:** la frase del panorama («Ci sono sterrati che ricordi…») e il titolo della chiusura usano le misure e il peso di `h1` (Feature Display Regular 400, 55px, 42px su mobile, interlinea 1.2), anche se sono H2: sono frasi a tutta larghezza, non titoli di sezione. Lo stesso vale per il titolo della **CardWeekend**. Gli altri H2 di sezione restano `h2`.
@@ -190,6 +191,21 @@ Ogni itinerario ha una sola immagine di copertina, ripetuta in tre posti che dev
 - **Stato delle linee:** le chip «In arrivo» (Labs) e «Prossimamente» (Expeditions) della home si ripetono uguali nel sottomenu «Esperienze»; una linea senza chip ha la sua pagina di catalogo. Quando lo stato cambia, cambia in entrambi i posti.
 - **Percorso (breadcrumb):** nelle pagine di catalogo, sopra il titolo; vedi FiltriCatalogo.
 
+## Pagine articolo
+
+Guide e articoli hanno un'impaginazione propria, pensata per leggere. Colori, scala degli spazi, titoli e occhielli restano quelli del sistema.
+
+- **Colonna di lettura:** larga al massimo 760px, centrata. Ci stanno testo, foto, caroselli, video, box e voci che si aprono. Solo la tabella con la mappa e le foto panoramiche ne escono, fino alla larghezza delle sezioni (1160px).
+- **Fondi:** la prima sezione dopo la foto di apertura è `mist`; tutte le altre sono `white`. Niente sezioni `navy`, `umber` o sabbia dentro un articolo: lo scuro resta all'apertura e al footer. Tra due sezioni bianche vale `space-sezione-raccordo`.
+- **Inizio:** la sezione `mist` si apre con un `periodo-chiave` che riassume l'articolo, poi il testo.
+- **Testo:** `body-articolo` in `slate`, `space-paragrafo` tra i paragrafi.
+- **Link nel testo:** `navy`, sottolineati (1px, a 3px dal testo); al passaggio del mouse `gold-deep`. Al focus tengono il contorno dei link nel testo (vedi Movimento).
+- **Zone o tappe:** ognuna si apre con `etichetta-numerata` («01 / A nord-ovest di Roma»), titolo `h3` e DatiZona. Tra una e l'altra `space-sezione`.
+- **Firma e data:** nell'apertura, sotto il testo, a `space-stacco`: «Di Andrea Gattini. Aggiornato il …» in `caption` `sand-96`. La data è quella dell'ultima modifica vera.
+- **Percorso (breadcrumb):** nell'apertura, sopra l'occhiello, a `space-stacco`: «Home / Guide / Lazio» in `caption` `sand-96`, con i link sottolineati nello stesso colore.
+- **Fonti e crediti delle foto:** in fondo all'ultima sezione, in due VociArticolo chiuse. I crediti usano `crediti-foto` in `slate`.
+- **Mobile:** tutto in una colonna; la mappa viene dopo la tabella e la mappina occupa tutta la larghezza.
+
 ## Componenti
 
 - **Button**: bottone principale e secondario del form multistep, CTA di pagina (anche nelle card, con la variante di attesa «Avvisami») e bottone secondario chiaro.
@@ -207,6 +223,15 @@ Ogni itinerario ha una sola immagine di copertina, ripetuta in tre posti che dev
 - **Header**: intestazione con logo e voci; su desktop resta attaccata in alto e, scorrendo, passa dalla versione trasparente sulla foto all'effetto vetro chiaro con logo a colori; la voce attiva cambia solo colore; su tablet e mobile, scorrendo verso l'alto, ricompare compatta in vetro chiaro e si nasconde scorrendo verso il basso.
 - **CardWeekend**: card a tutta larghezza della home che presenta un weekend in evidenza, con foto, velo, adesivo facoltativo, occhiello, titolo, testo e CTA.
 - **MenuEsperienze**: voce «Esperienze» dell'intestazione con il sottomenu in vetro chiaro delle tre linee, che scende all'apertura, e le stesse chip di stato della home.
+- **AperturaArticolo**: apertura di un articolo con foto a rotazione, luogo di ogni foto, puntini e pausa.
+- **CaroselloFoto**: due o più foto dello stesso luogo in un articolo, con frecce e puntini; non scorre da solo.
+- **FotoArticolo**: foto con didascalia nella colonna di lettura e foto panoramica che ne esce.
+- **VociArticolo**: voci che si aprono su sezione chiara (nota sul metodo, fonti, crediti).
+- **BoxRegole**: box «Le regole qui» di una zona, con un titolo per ogni regola.
+- **ZoneMappa**: tabella numerata delle zone con la mappa ferma accanto, segnaposto e popup.
+- **DatiZona**: quattro dati sotto il titolo di una zona.
+- **IndiceLaterale**: indice delle zone, fermo a sinistra della colonna su desktop.
+- **MappinaZona**: piccola mappa di una zona dentro il testo.
 
 ## Icone
 
