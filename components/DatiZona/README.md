@@ -1,4 +1,4 @@
-Quattro dati sotto il titolo di una zona, sempre gli stessi e nello stesso ordine in tutto l'articolo (per esempio Da Roma, Quota, Tratti oltre 15%, Fondo).
+Quattro dati sotto il titolo di una zona, sempre gli stessi e nello stesso ordine in tutto l'articolo (Distanza da Roma, Altitudine, Pendenza oltre 15%, Fondo). I primi tre hanno lo stesso nome delle colonne di ZoneMappa.
 
 **Cosa fornisce chi lo usa:** quattro etichette e quattro valori brevi.
 

@@ -228,7 +228,7 @@ Guide e articoli hanno un'impaginazione propria, pensata per leggere. Colori, sc
 - **FotoArticolo**: foto con didascalia nella colonna di lettura e foto panoramica che ne esce.
 - **VociArticolo**: voci che si aprono su sezione chiara (nota sul metodo, fonti, crediti).
 - **BoxRegole**: box «Le regole qui» di una zona, con un titolo per ogni regola.
-- **ZoneMappa**: tabella numerata delle zone con la mappa ferma accanto, segnaposto e popup.
+- **ZoneMappa**: tabella numerata delle zone con la mappa ferma accanto, segnaposto e popup, e grafico delle altitudini.
 - **DatiZona**: quattro dati sotto il titolo di una zona.
 - **IndiceLaterale**: indice delle zone, fermo a sinistra della colonna su desktop.
 - **MappinaZona**: piccola mappa di una zona dentro il testo.
